@@ -20,9 +20,10 @@ Deno.serve(async (req) => {
 
   try {
     const apiKey = Deno.env.get("RESEND_API_KEY");
-    if (!apiKey) {
+    const lovableKey = Deno.env.get("LOVABLE_API_KEY");
+    if (!apiKey || !lovableKey) {
       return new Response(
-        JSON.stringify({ error: "RESEND_API_KEY is not configured" }),
+        JSON.stringify({ error: "Email connector is not configured" }),
         { status: 500, headers: { ...corsHeaders, "Content-Type": "application/json" } },
       );
     }
@@ -58,10 +59,11 @@ Deno.serve(async (req) => {
       </div>
     `;
 
-    const resendRes = await fetch("https://api.resend.com/emails", {
+    const resendRes = await fetch("https://connector-gateway.lovable.dev/resend/emails", {
       method: "POST",
       headers: {
-        Authorization: `Bearer ${apiKey}`,
+        Authorization: `Bearer ${lovableKey}`,
+        "X-Connection-Api-Key": apiKey,
         "Content-Type": "application/json",
       },
       body: JSON.stringify({
