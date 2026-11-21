@@ -144,7 +144,7 @@ Edith is from Salzburg, Austria. In addition to her work as a social worker, she
 Edith Trenker — Treasurer
 
 From Hagenberg, Austria. Brings accounting expertise to the role, working as an accounting clerk in a construction company. Childhood friend of Simon's mom. Loves gardening and baking homemade bread.
-LinkedIn: https://www.linkedin.com/in/edith-rockenschaub-8272b1231/
+LinkedIn: https://www.linkedin.com/in/edith-trenker-8272b1231/
 
 Katri Rouvali — Secretary
 

@@ -22,7 +22,7 @@ const team = [
   { name: "Reinhard Pell", role: "Founder & Chairman", linkedin: "https://www.linkedin.com/in/reinhard-pell-88a1657b/" },
   { name: "Edith Pell", role: "Co-Founder & Vice Chairwoman" },
   { name: "Katri Rouvali", role: "Secretary" },
-  { name: "Edith Trenker", role: "Treasurer", linkedin: "https://www.linkedin.com/in/edith-rockenschaub-8272b1231/" },
+  { name: "Edith Trenker", role: "Treasurer", linkedin: "https://www.linkedin.com/in/edith-trenker-8272b1231/" },
 ];
 
 const volunteers = [
