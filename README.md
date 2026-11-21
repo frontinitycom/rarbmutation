@@ -141,7 +141,7 @@ Edith Pell — Co-Founder & Vice Chairwoman
 
 Edith is from Salzburg, Austria. In addition to her work as a social worker, she manages daily life for Simon — from physiotherapy at home to cooking his favorite foods. She believes that determination, community, and science will lead to a cure. When not with family, she hikes and runs in the mountains around Salzburg.
 
-Edith Rockenschaub — Treasurer
+Edith Trenker — Treasurer
 
 From Hagenberg, Austria. Brings accounting expertise to the role, working as an accounting clerk in a construction company. Childhood friend of Simon's mom. Loves gardening and baking homemade bread.
 LinkedIn: https://www.linkedin.com/in/edith-rockenschaub-8272b1231/

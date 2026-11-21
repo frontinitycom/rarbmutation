@@ -5,7 +5,7 @@ import type { Lang } from "@/content/site";
 import reinhardPhoto from "@/assets/reinhard-pell-portrait.jpg";
 import edithPhoto from "@/assets/edith-pell-portrait.jpg";
 import katriPhoto from "@/assets/katri-rouvali.jpg";
-import edithRockenschaubPhoto from "@/assets/edith-rockenschaub.jpeg";
+import edithTrenkerPhoto from "@/assets/edith-trenker.jpeg";
 import ivanaPhoto from "@/assets/volunteers/ivana.jpeg";
 import kathiPhoto from "@/assets/volunteers/kathi.jpeg";
 
@@ -13,7 +13,7 @@ const photos: Record<string, string> = {
   "Reinhard Pell": reinhardPhoto,
   "Edith Pell": edithPhoto,
   "Katri Rouvali": katriPhoto,
-  "Edith Rockenschaub": edithRockenschaubPhoto,
+  "Edith Trenker": edithTrenkerPhoto,
   "Ivana Ursić Ivić": ivanaPhoto,
   "Kathi Carl": kathiPhoto,
 };
@@ -22,7 +22,7 @@ const team = [
   { name: "Reinhard Pell", role: "Founder & Chairman", linkedin: "https://www.linkedin.com/in/reinhard-pell-88a1657b/" },
   { name: "Edith Pell", role: "Co-Founder & Vice Chairwoman" },
   { name: "Katri Rouvali", role: "Secretary" },
-  { name: "Edith Rockenschaub", role: "Treasurer", linkedin: "https://www.linkedin.com/in/edith-rockenschaub-8272b1231/" },
+  { name: "Edith Trenker", role: "Treasurer", linkedin: "https://www.linkedin.com/in/edith-rockenschaub-8272b1231/" },
 ];
 
 const volunteers = [

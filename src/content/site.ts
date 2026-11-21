@@ -30,7 +30,7 @@ export const socials = {
   email: "rpell@rarbmutation.org",
 };
 
-export const donationGoal = { raised: 332000, goal: 800000 };
+export const donationGoal = { raised: 355000, goal: 800000 };
 
 export const kids = [
   {
