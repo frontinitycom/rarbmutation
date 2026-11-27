@@ -13,24 +13,24 @@ export default function WhatIs({ lang }: { lang: Lang }) {
   const de = lang === "de";
 
   const refs = [
-    { authors: "Srour et al. 2013", title: de ? "Rezessive und dominante Mutationen im Retinsäure-Rezeptor Beta bei Mikrophthalmie und Zwerchfellhernie" : "Recessive and Dominant Mutations in Retinoic Acid Receptor Beta in Cases with Microphthalmia and Diaphragmatic Hernia", href: "https://pmc.ncbi.nlm.nih.gov/articles/PMC3791254/" },
-    { authors: "Srour et al. 2016", title: de ? "Gain-of-Function-Mutationen in RARB verursachen geistige Behinderung mit fortschreitender motorischer Beeinträchtigung" : "Gain-of-Function Mutations in RARB Cause Intellectual Disability with Progressive Motor Impairment", href: "https://onlinelibrary.wiley.com/doi/10.1002/humu.23004" },
-    { authors: "Foster et al. 2019", title: de ? "RARB-assoziierte kolische Hypoganglionose" : "Retinoic acid receptor beta variant-related colonic hypoganglionosis", href: "https://onlinelibrary.wiley.com/doi/10.1002/ajmg.a.61078" },
-    { authors: "Caron et al. 2023", title: de ? "Klinische und funktionelle Heterogenität bei Störungen des Retinsäure-Rezeptors Beta" : "Clinical and functional heterogeneity associated with the disruption of retinoic acid receptor beta", href: "https://www.gimjournal.org/article/S1098-3600(23)00869-9/fulltext" },
-    { authors: "Trieschmann et al. 2023", title: de ? "De-novo-RARB-Variante in Verbindung mit Mikrophthalmie und Dystonie" : "De novo retinoic acid receptor beta (RARB) variant associated with microphthalmia and dystonia", href: "https://www.sciencedirect.com/science/article/abs/pii/S1769721223001088?via%3Dihub" },
-    { authors: "Replogle et al. 2024", title: de ? "De-novo-nichtkodierende RARB-Variante bei komplexer Mikrophthalmie verändert ein putatives regulatorisches Element" : "A De Novo Noncoding RARB Variant Associated with Complex Microphthalmia Alters a Putative Regulatory Element", href: "https://onlinelibrary.wiley.com/doi/10.1155/2024/6619280" },
+    { authors: "Srour et al. 2013", title: "Recessive and Dominant Mutations in Retinoic Acid Receptor Beta in Cases with Microphthalmia and Diaphragmatic Hernia", href: "https://pmc.ncbi.nlm.nih.gov/articles/PMC3791254/" },
+    { authors: "Srour et al. 2016", title: "Gain-of-Function Mutations in RARB Cause Intellectual Disability with Progressive Motor Impairment", href: "https://onlinelibrary.wiley.com/doi/10.1002/humu.23004" },
+    { authors: "Foster et al. 2019", title: "Retinoic acid receptor beta variant-related colonic hypoganglionosis", href: "https://onlinelibrary.wiley.com/doi/10.1002/ajmg.a.61078" },
+    { authors: "Caron et al. 2023", title: "Clinical and functional heterogeneity associated with the disruption of retinoic acid receptor beta", href: "https://www.gimjournal.org/article/S1098-3600(23)00869-9/fulltext" },
+    { authors: "Trieschmann et al. 2023", title: "De novo retinoic acid receptor beta (RARB) variant associated with microphthalmia and dystonia", href: "https://www.sciencedirect.com/science/article/abs/pii/S1769721223001088?via%3Dihub" },
+    { authors: "Replogle et al. 2024", title: "A De Novo Noncoding RARB Variant Associated with Complex Microphthalmia Alters a Putative Regulatory Element", href: "https://onlinelibrary.wiley.com/doi/10.1155/2024/6619280" },
   ];
 
   const facts = de
     ? [
-        { icon: Dna, text: "Ultra-seltene neurologische Entwicklungsstörung, ausgelöst durch Mutationen im RARB-Gen." },
-        { icon: Sparkles, text: "Wird auch als RARB-assoziierte Erkrankung bezeichnet." },
-        { icon: Activity, text: "In der Regel autosomal-dominant — eine veränderte Genkopie reicht aus." },
-        { icon: AlertCircle, text: "Häufigste Mutation: p.R387C — bei rund einem Drittel der Diagnostizierten." },
-        { icon: Brain, text: "RARβ ist ein durch Retinsäure aktivierter Transkriptionsfaktor — entscheidend für Augen, Zwerchfell, Herz und Gehirn." },
-        { icon: Eye, text: "Typisch: Augenfehlbildungen, Hypotonie, Dystonie/Spastik, Sprachverzögerung, Schluckprobleme." },
-        { icon: Sparkles, text: "Schwere und Symptomkombination variieren stark von Kind zu Kind." },
-        { icon: AlertCircle, text: "Bislang gibt es keine zugelassene Therapie für MCOPS12." },
+        { icon: Dna, text: "MCOPS12 ist eine extrem seltene neurologische Entwicklungsstörung, die durch Mutationen im RARB-Gen verursacht wird." },
+        { icon: Sparkles, text: "Die Erkrankung wird auch als RARB-assoziierte Erkrankung (RARB-related disorder) bezeichnet." },
+        { icon: Activity, text: "In den meisten Fällen handelt es sich um eine autosomal-dominante Erkrankung, was bedeutet, dass bereits eine Mutation in nur einer der beiden Kopien des RARB-Gens ausreicht, um die Erkrankung auszulösen." },
+        { icon: AlertCircle, text: "Die häufigste bekannte RARB-Variante ist p.Arg387Cys (p.R387C), die bei etwa 30 % der diagnostizierten Betroffenen gefunden wird." },
+        { icon: Brain, text: "RARB ist ein Transkriptionsfaktor, welcher durch Retinsäure (einen Stoffwechselprodukt von Vitamin A) aktiviert wird, und spielt eine entscheidende Rolle bei der Entwicklung der Augen, des Zwerchfells, des Herzens und des Gehirns." },
+        { icon: Eye, text: "Zu den häufigsten klinischen Merkmalen gehören Augenfehlbildungen, Hypotonie (verminderte Muskelspannung), fortschreitende Dystonie und/oder Spastik, Sprachentwicklungsverzögerungen sowie Schluckbeschwerden." },
+        { icon: Sparkles, text: "Die Schwere der Erkrankung und die Kombination der Symptome können von Kind zu Kind sehr unterschiedlich sein." },
+        { icon: AlertCircle, text: "Derzeit gibt es keine zugelassene Therapie für MCOPS12" },
       ]
     : [
         { icon: Dna, text: "An ultra-rare neurodevelopmental disorder caused by mutations in the RARB gene." },
@@ -56,7 +56,7 @@ export default function WhatIs({ lang }: { lang: Lang }) {
         eyebrow={de ? "Die Krankheit" : "The disease"}
         title={de ? <>Was ist <HeroAccent>MCOPS12</HeroAccent>?</> : <>What is <HeroAccent>MCOPS12</HeroAccent>?</>}
         sub={de
-          ? <>Syndromale Mikrophthalmie 12 (MCOPS12) ist eine ultra-seltene neurologische Entwicklungsstörung, die durch Mutationen im Gen für den Retinsäure-Rezeptor Beta (<em>RARB</em>) verursacht wird.</>
+          ? <>Syndromale Mikrophthalmie 12 (MCOPS12) ist eine extrem seltene neurologische Entwicklungsstörung, die durch Mutationen im Retinsäure-Rezeptor-Beta-Gen (<em>RARB</em>) verursacht wird.</>
           : <>Syndromic microphthalmia 12 (MCOPS12) is an ultra-rare neurodevelopmental disorder caused by mutations in the retinoic acid receptor beta (<em>RARB</em>) gene.</>}
       />
 
@@ -112,7 +112,7 @@ export default function WhatIs({ lang }: { lang: Lang }) {
               {
                 label: de ? "Ursache" : "Cause",
                 body: de ? (
-                  <>Syndromale Mikrophthalmie 12 (MCOPS12) ist eine ultra-seltene neurologische Entwicklungsstörung, die durch Mutationen im Gen für den Retinsäure-Rezeptor Beta (<em>RARB</em>) verursacht wird (<Cite href="https://onlinelibrary.wiley.com/doi/10.1002/humu.23004">Srour et al. 2016</Cite>).</>
+                  <>Syndromale Mikrophthalmie 12 (MCOPS12) ist eine extrem seltene neurologische Entwicklungsstörung, die durch Mutationen im Retinsäure-Rezeptor-Beta-Gen (<em>RARB</em>) verursacht wird (<Cite href="https://onlinelibrary.wiley.com/doi/10.1002/humu.23004">Srour et al. 2016</Cite>).</>
                 ) : (
                   <>Syndromic microphthalmia 12 (MCOPS12) is an ultra-rare neurodevelopmental disorder caused by mutations in the retinoic acid receptor beta (<em>RARB</em>) gene (<Cite href="https://onlinelibrary.wiley.com/doi/10.1002/humu.23004">Srour et al. 2016</Cite>).</>
                 ),
@@ -120,7 +120,7 @@ export default function WhatIs({ lang }: { lang: Lang }) {
               {
                 label: de ? "Geschichte & Häufigkeit" : "History & prevalence",
                 body: de ? (
-                  <>Die Erkrankung wurde 2013 erstmals in der medizinischen Literatur beschrieben (<Cite href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3791254/">Srour et al. 2013</Cite>). Das jüngste systematische Review, veröffentlicht 2023, fasste klinische Daten von 52 Personen weltweit zusammen — MCOPS12 zählt damit zu den seltensten bekannten Erkrankungen (<Cite href="https://www.gimjournal.org/article/S1098-3600(23)00869-9/fulltext">Caron et al. 2023</Cite>). Da viele Kinder mit dieser Erkrankung nicht oder fälschlich als Zerebralparese bzw. unspezifische Entwicklungsstörung diagnostiziert werden, ist die tatsächliche Zahl der Betroffenen vermutlich höher.</>
+                  <>Die Erkrankung wurde erstmals 2013 in der medizinischen Fachliteratur beschrieben (<Cite href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3791254/">Srour et al. 2013</Cite>). Eine systematische Übersichtsarbeit aus dem Jahr 2023 fasste Daten von 52 Fällen weltweit zusammen — MCOPS12 zählt damit zu den seltensten bekannten Erkrankungen (<Cite href="https://www.gimjournal.org/article/S1098-3600(23)00869-9/fulltext">Caron et al. 2023</Cite>). Da viele Kinder mit dieser Erkrankung nicht oder fälschlich als Zerebralparese bzw. unspezifische Entwicklungsstörung diagnostiziert werden, ist die tatsächliche Zahl der Betroffenen vermutlich höher.</>
                 ) : (
                   <>It was first described in the medical literature in 2013 (<Cite href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3791254/">Srour et al. 2013</Cite>). The most recent systematic review, published in 2023, compiled clinical data from 52 individuals worldwide, making MCOPS12 one of the rarest disorders known (<Cite href="https://www.gimjournal.org/article/S1098-3600(23)00869-9/fulltext">Caron et al. 2023</Cite>). Because many children with this condition may be undiagnosed or misdiagnosed as having cerebral palsy or an unspecified neurodevelopmental disorder, the true number of people living with MCOPS12 is likely higher.</>
                 ),
@@ -128,7 +128,7 @@ export default function WhatIs({ lang }: { lang: Lang }) {
               {
                 label: de ? "Klinisches Bild" : "Clinical picture",
                 body: de ? (
-                  <>Die meisten Kinder mit MCOPS12 zeigen in den ersten Lebensjahren eine Kombination aus Augenfehlbildungen (wie Mikrophthalmie, d. h. ein oder beide Augen sind kleiner als normal), niedrigem Muskeltonus (Hypotonie) und fortschreitenden Bewegungsstörungen (Dystonie und/oder Spastik) (<Cite href="https://www.sciencedirect.com/science/article/abs/pii/S1769721223001088?via%3Dihub">Trieschmann et al. 2023</Cite>). Manche haben zusätzlich eine globale Entwicklungsverzögerung, Schluckprobleme sowie periphere Auffälligkeiten wie Zwerchfellfehlbildungen oder angeborene Herzfehler. Die Bandbreite der Symptome ist groß und variiert stark in der Ausprägung — nicht jedes Kind hat jedes Merkmal.</>
+                  <>Die meisten Kinder mit MCOPS12 zeigen eine Kombination aus entwicklungsbedingten Augenfehlbildungen – wie einer Mikrophthalmie, bei der ein oder beide Augen kleiner als normal sind –, einer verminderten Muskelspannung (Hypotonie) und fortschreitenden Bewegungsstörungen (Dystonie und/oder Spastik), die in den ersten Lebensjahren auftreten (<Cite href="https://www.sciencedirect.com/science/article/abs/pii/S1769721223001088?via%3Dihub">Trieschmann et al. 2023</Cite>). Einige Betroffene weisen zudem eine globale Entwicklungsverzögerung, Schluckbeschwerden sowie angeborene Fehlbildungen des Zwerchfells oder Herzens auf. Das Symptomspektrum ist breit gefächert und variiert stark in seiner Ausprägung.</>
                 ) : (
                   <>Most children with MCOPS12 show a combination of developmental eye anomalies (such as microphthalmia, meaning one or both eyes are smaller than normal), low muscle tone (hypotonia), and progressive movement disorders (dystonia and/or spasticity) that appear in the first years of life (<Cite href="https://www.sciencedirect.com/science/article/abs/pii/S1769721223001088?via%3Dihub">Trieschmann et al. 2023</Cite>). Some also have a global developmental delay, swallowing difficulties, and peripheral defects such as diaphragmatic anomalies or congenital heart defects. The range of symptoms is wide and varies strongly in severity, and not every child has every feature.</>
                 ),
@@ -136,7 +136,7 @@ export default function WhatIs({ lang }: { lang: Lang }) {
               {
                 label: de ? "Vererbung" : "Inheritance",
                 body: de ? (
-                  <>MCOPS12 ist in der Regel eine autosomal-dominante Erkrankung — eine Veränderung in nur einer der beiden Kopien des <em>RARB</em>-Gens reicht aus, um die Störung zu verursachen. In den meisten Familien tritt die Genveränderung spontan beim betroffenen Kind auf und ist bei den Eltern nicht vorhanden — dies wird als de-novo-Variante bezeichnet. In einer kleinen Zahl von Familien wird die Variante vererbt. Eine sehr seltene rezessive Form, bei der beide Kopien von <em>RARB</em> betroffen sind, wurde ebenfalls beschrieben (<Cite href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3791254/">Srour et al. 2013</Cite>).</>
+                  <>MCOPS12 ist in der Regel eine autosomal-dominante Erkrankung. Dies bedeutet, dass eine Veränderung in nur einer der beiden Kopien des <em>RARB</em>-Gens ausreicht, um die Krankheit zu verursachen. In den meisten Familien tritt die Genmutation spontan beim betroffenen Kind auf und ist bei den Eltern nicht vorhanden (de novo Variante). In einer kleinen Anzahl von Familien wird die Mutation vererbt. Eine sehr seltene rezessive Form, bei der beide Kopien des <em>RARB</em>-Gens betroffen sind, wurde ebenfalls beschrieben (<Cite href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3791254/">Srour et al. 2013</Cite>).</>
                 ) : (
                   <>MCOPS12 is usually an autosomal dominant condition, meaning that a change in just one of the two copies of the <em>RARB</em> gene is enough to cause the disorder. In most families the gene change happens spontaneously in the affected child and is not present in the parents — this is called a de novo variant. In a small number of families the variant is inherited. A very rare recessive form, in which both copies of <em>RARB</em> are affected, has also been reported (<Cite href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3791254/">Srour et al. 2013</Cite>).</>
                 ),
@@ -181,7 +181,7 @@ export default function WhatIs({ lang }: { lang: Lang }) {
 
       {/* References */}
       <section className="container-tight py-20">
-        <Reveal><SectionTitle eyebrow={de ? "Quellen" : "References"} title={de ? "Wissenschaftliche Literatur" : "Scientific literature"} /></Reveal>
+        <Reveal><SectionTitle eyebrow={de ? "Referenzen" : "References"} title={de ? "Wissenschaftliche Literatur" : "Scientific literature"} /></Reveal>
         <div className="grid gap-3">
           {refs.map((r, i) => (
             <Reveal key={r.href} delay={i * 70}>

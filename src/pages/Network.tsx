@@ -16,7 +16,7 @@ import babyHero from "@/assets/network-baby.png.asset.json";
 
 const sisters = [
   { n: "A Cure for Sophia and Friends", u: "https://www.acureforsophiaandfriends.com/", c: "USA", logo: sophiaLogo },
-  { n: "A Cure for Sienna", u: "https://www.facebook.com/acureforsienna/", c: "Australia", logo: siennaLogo },
+  { n: "A Cure for Sienna", u: "https://www.facebook.com/acureforsienna/", c: "Australia", cDe: "Australien", logo: siennaLogo },
 ];
 
 const memberships = [
@@ -42,9 +42,7 @@ export default function Network({ lang }: { lang: Lang }) {
       name: "Centre de recherche Azrieli du CHU Sainte-Justine",
       country: de ? "Kanada" : "Canada",
       lead: "Prof. Jacques L. Michaud, MD, FRCP",
-      role: de
-        ? "Direktor, Centre de recherche Azrieli du CHU Sainte-Justine; Professor für Pädiatrie und Neurowissenschaften, Université de Montréal"
-        : "Director, Centre de recherche Azrieli du CHU Sainte-Justine; Professor of Pediatrics and Neurosciences, Université de Montréal",
+      role: "Director, Centre de recherche Azrieli du CHU Sainte-Justine; Professor of Pediatrics and Neurosciences, Université de Montréal",
       url: "https://research.chusj.org/en/Home",
     },
     {
@@ -82,12 +80,12 @@ export default function Network({ lang }: { lang: Lang }) {
             <div>
               <p className="font-display text-2xl sm:text-3xl text-navy leading-snug">
                 {de
-                  ? "„Wir können nicht warten, bis jemand anderes eine Behandlung entwickelt — also tun wir es selbst.“"
+                  ? "„Wenn warten keine Option ist: Wir entwickeln die Therapie selbst.“"
                   : "“We cannot wait for someone else to develop a treatment — so we do it ourselves.”"}
               </p>
               <p className="text-base sm:text-lg text-foreground/75 mt-5 leading-relaxed">
                 {de
-                  ? "Was als persönliche Suche zweier Eltern begann, ist heute eine internationale Forschungsinitiative — getragen von Familien, Wissenschaftler:innen und Unterstützer:innen weltweit."
+                  ? "Was als persönliche Suche zweier Eltern begann, ist zu einer globalen Forschungsinitiative gewachsen – getragen von Familien, Forschungsteams und Unterstützenden weltweit."
                   : "What began as the personal search of two parents has become an international research effort — carried by families, scientists and supporters all over the world."}
               </p>
             </div>
@@ -101,7 +99,7 @@ export default function Network({ lang }: { lang: Lang }) {
         <Reveal>
           <p className="text-lg leading-relaxed text-foreground/85 max-w-4xl">
             {de
-              ? <>Nach der Gründung von <strong className="text-navy">Cure MCOPS12</strong> im Jahr 2020 haben wir ein globales Netzwerk aus betroffenen Familien und Forschenden aufgebaut. Wir sind stolz auf die Zusammenarbeit mit <strong className="text-navy">A Cure for Sophia and Friends</strong> in den USA und <strong className="text-navy">A Cure for Sienna</strong> in Australien — vereint durch eine gemeinsame Mission: Bewusstsein schaffen und Mittel sammeln, um wissenschaftliche Forschung und Wirkstoffentwicklung zu unterstützen, die schließlich zu einer Heilung für MCOPS12-Patient:innen führen wird.</>
+              ? <>Nach der Gründung von <strong className="text-navy">Cure MCOPS12</strong> im Jahr 2020 haben wir ein globales Netzwerk aus betroffenen Familien und Forschenden aufgebaut. Wir sind stolz auf die Zusammenarbeit mit <strong className="text-navy">A Cure for Sophia and Friends</strong> in den USA und <strong className="text-navy">A Cure for Sienna</strong> in Australien. Uns verbindet eine gemeinsame Mission: Wir schaffen Bewusstsein und sammeln Spenden, um die wissenschaftliche Forschung und Therapieentwicklung voranzutreiben.</>
               : <>After establishing <strong className="text-navy">Cure MCOPS12</strong> in 2020, we built a global network of patient advocates and researchers. We are proud to collaborate with <strong className="text-navy">A Cure for Sophia and Friends</strong> in the United States and <strong className="text-navy">A Cure for Sienna</strong> in Australia, united by a shared mission: raise awareness and fundraising to support scientific research and drug development that will ultimately result in a cure for MCOPS12 patients.</>}
           </p>
         </Reveal>
@@ -110,7 +108,7 @@ export default function Network({ lang }: { lang: Lang }) {
       {/* Sister organisations */}
       <section className="bg-muted/40 py-20">
         <div className="container-tight">
-          <SectionTitle eyebrow={de ? "Schwesterorganisationen" : "Sister organisations"} title={de ? "Patientenorganisationen weltweit" : "Patient organisations worldwide"} />
+          <SectionTitle eyebrow={de ? "Partnerorganisationen" : "Sister organisations"} title={de ? "Unsere globalen Partner" : "Patient organisations worldwide"} />
           <div className="grid sm:grid-cols-2 gap-6">
             {sisters.map((p, i) => (
               <Reveal key={p.n} delay={i * 120}>
@@ -120,7 +118,7 @@ export default function Network({ lang }: { lang: Lang }) {
                   </div>
                   <div className="flex-1 min-w-0 w-full">
                     <p className="font-display font-semibold text-navy text-lg leading-tight break-words">{p.n}</p>
-                    <p className="text-sm text-foreground/60 mt-1">{p.c}</p>
+                    <p className="text-sm text-foreground/60 mt-1">{de && "cDe" in p ? (p as any).cDe : p.c}</p>
                     <p className="text-xs text-teal mt-2 break-all group-hover:underline">{p.u.replace(/^https?:\/\//, "")}</p>
                   </div>
                   <ExternalLink className="hidden sm:block w-5 h-5 text-teal shrink-0 group-hover:translate-x-1 transition-transform" />
@@ -134,11 +132,11 @@ export default function Network({ lang }: { lang: Lang }) {
 
       {/* Scientific Network */}
       <section className="container-tight py-20">
-        <SectionTitle eyebrow={de ? "Wissenschaftliches Netzwerk" : "Scientific Network"} title={de ? "Akademische und industrielle Partner" : "Academic and industry partners"} />
+        <SectionTitle eyebrow={de ? "Wissenschaftliches Netzwerk" : "Scientific Network"} title={de ? "Akademische Partnereinrichtungen und Industriepartner" : "Academic and industry partners"} />
         <Reveal>
           <p className="text-lg leading-relaxed text-foreground/85 max-w-4xl mb-12">
             {de
-              ? "Wir haben ein globales wissenschaftliches Netzwerk mit akademischen Institutionen (in Frankreich und Kanada) und einem Biotech-Unternehmen in den USA aufgebaut, um die Grundlagenforschung voranzutreiben und Therapien für MCOPS12 zu entwickeln."
+              ? "Durch unser globales Netzwerk mit akademischen Partnereinrichtungen in Frankreich und Kanada sowie einem Biotech-Unternehmen in den USA bündeln wir Expertise, um die Grundlagenforschung zu beschleunigen und gezielte Therapien zu entwickeln."
               : "We have established a global scientific network with academic institutions (in France and Canada) and a biotech company in the USA to foster fundamental research and develop therapies for MCOPS12."}
           </p>
         </Reveal>
@@ -167,8 +165,8 @@ export default function Network({ lang }: { lang: Lang }) {
 
         <Reveal>
           <p className="text-foreground/80 mt-10 max-w-4xl text-lg">
-            {de ? "Mehr zu unseren bisherigen und laufenden Programmen findest du unter " : "To learn more about our past and current programs, have a look at "}
-            <Link to={`${base}/funded-rd-programs`} className="text-teal font-semibold hover:underline">{de ? "Geförderte F&E-Programme" : "Funded R&D Programs"}</Link>.
+            {de ? "Um mehr über unsere vergangenen und aktuellen Programme zu erfahren, werfen Sie einen Blick auf den Bereich " : "To learn more about our past and current programs, have a look at "}
+            <Link to={`${base}/funded-rd-programs`} className="text-teal font-semibold hover:underline">{de ? "Geförderte Forschungsprogramme" : "Funded R&D Programs"}</Link>.
           </p>
         </Reveal>
       </section>
@@ -176,11 +174,11 @@ export default function Network({ lang }: { lang: Lang }) {
       {/* Memberships */}
       <section className="bg-muted/40 py-20">
         <div className="container-tight">
-          <SectionTitle eyebrow={de ? "Mitgliedschaften" : "Memberships"} title={de ? "Allianzen für seltene Erkrankungen" : "Rare disease alliances"} />
+          <SectionTitle eyebrow={de ? "Mitgliedschaften" : "Memberships"} title={de ? "Dachverbände für seltene Erkrankungen" : "Rare disease alliances"} />
           <Reveal>
             <p className="text-lg leading-relaxed text-foreground/85 max-w-4xl mb-10">
               {de
-                ? "Darüber hinaus sind wir stolzes Mitglied der gemeinnützigen Allianzen für seltene Erkrankungen Pro Rare Austria und EURORDIS."
+                ? "Wir sind stolzes Mitglied der Dachverbände für seltene Erkrankungen Pro Rare Austria und EURORDIS."
                 : "Further, we are proud member of the non-profit rare disease alliances Pro Rare Austria and EURORDIS."}
             </p>
           </Reveal>
