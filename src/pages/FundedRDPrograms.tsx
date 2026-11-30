@@ -147,17 +147,63 @@ const makeTimeline = (base: string): TimelineItem[] => [
 ];
 
 
+
+const makeGermanTimeline = (base: string): TimelineItem[] => [
+  {
+    period: "2019 – 2022",
+    title: "RAinRARE - EU finanziertes Forschungsprojekt (EJPRD Joint Transnational Call 2018)",
+    short: <>In diesem Projekt wurde die Grundlagenarbeit zur Entschlüsselung des Krankheitsmechanismus von MCOPS12 erarbeitet. Dies geschah durch die Herstellung und Charakterisierung von MCOPS12-Mausmodellen und der Etablierung eines patientenspezifischen neuronalen Zellmodells aus induzierten pluripotenten Stammzellen (iPSCs).</>,
+    details: <div className="space-y-5"><p>Mehr Info durch Anklicken: <a className="text-teal font-semibold hover:underline" href="https://www.ejprarediseases.org/rainrare/" target="_blank" rel="noreferrer">RAinRARE</a></p><img src={rainrareImg} alt="RAinRARE – Joint Transnational Call 2018" className="w-full h-auto" loading="lazy" /></div>,
+  },
+  {
+    period: "2022 – 2024",
+    title: "Charakterisierung von MCOPS12-Mausmodellen & Drug Repurposing Studie",
+    short: <>Durchführung einer Studie zur umfassenden Charakterisierung und Validierung von vier MCOPS12-Mausmodellen (mit unterschiedlichen RARB-Mutationen), einschließlich bioanalytischer Studien zur Entschlüsselung des Krankheitsmechanismus.</>,
+    details: <div className="space-y-5">
+      <p>Drug Repurposing (Wirkstoff Neupositionierung): Die Suche nach neuen therapeutischen Anwendungsgebieten von bereits zugelassenen oder sich in der klinischen Entwicklung befindlichen Medikamenten. Unter Anwendung dieses Ansatzes wurden sechs Wirkstoffe für neurologische Erkrankungen (kommerziell erhältlich oder in klinischen Studien) auf eine Verbesserung der neurologischen Symptomatik in MCOPS12-Mäusen evaluiert.</p>
+      <p>Die Forschungsarbeiten wurden am IGBMC (Arbeitsgruppe Dr. Wojciech Krezel) durchgeführt. Eine Master-Studentin und ein Doktorand wurden von Cure MCOPS12 mitfinanziert.</p>
+      <div><p className="font-semibold">Ergebnisse:</p><p>Zwei Publikationen:</p><ul className="space-y-3 mt-2">
+        <li><a className="text-teal font-semibold hover:underline" href="https://www.biorxiv.org/content/10.64898/2026.02.20.706764v1" target="_blank" rel="noreferrer">Zinter et al. 2026: Compromised striatal structure and function in mouse models of RARB-related disorder</a></li>
+        <li><a className="text-teal font-semibold hover:underline" href="https://www.sciencedirect.com/science/article/pii/S0969996125001597?via%3Dihub" target="_blank" rel="noreferrer">Zinter et al. 2025: Compromised retinoic acid receptor beta expression accelerates the onset of motor, cellular and molecular abnormalities in a mouse model of Huntington’s disease</a></li>
+      </ul></div>
+      <div><p className="font-semibold">Potenzielle therapeutische Wirkstoffe:</p><p>Drei Wirkstoffe zeigten eine Verbesserung der kognitiven Funktionen in MCOPS12-Mausmodellen. Diese Substanzen werden nun in einem patientenspezifischen neuronalen Zellmodell weiter evaluiert, um den therapeutischen Nutzen zu überprüfen.</p></div>
+    </div>,
+  },
+  {
+    period: "2023 – fortlaufend", title: "Entwicklung von Simons personalisierter ASO Therapie",
+    short: <>Unser Lebensprojekt und Herzensangelegenheit. Für weitere Informationen bitte hier klicken: <Link to={`${base}/simons-aso-therapy`} className="text-teal font-semibold hover:underline">Simons ASO Therapie</Link></>,
+  },
+  {
+    period: "2024 – 2026", title: "Lipidomik-Biomarkerstudie",
+    short: <>Diese Studie evaluiert dysfunktionale Lipidstoffwechsel im Gehirn von zwei unterschiedlichen MCOPS12-Mausmodellen. Die Ergebnisse werden Aufschluss darüber geben, ob der zerebrale Lipidstoffwechsel auch bei MCOPS12-Patient:innen beeinträchtigt ist.<br /><br />Die Forschungsarbeiten werden am IGBMC (Arbeitsgruppe Dr. Wojciech Krezel) durchgeführt. Eine Doktorandin wurde gemeinschaftlich von Cure MCOPS12 und A Cure for Sophia and Friends kofinanziert.</>,
+  },
+  {
+    period: "2024 – fortlaufend", title: "MCOPS12 (RARB) Natural History Study",
+    short: <>Diese wichtige Studie erfasst die klinischen Merkmale (Symptome) von MCOPS12-Patient:innen über mehrere Jahre hinweg. Das Ziel der Studie ist es, das Verständnis der Genotyp-Phänotyp-Korrelationen bei spezifischen RARB-Mutationen zu vertiefen und eine valide Datengrundlage für zukünftige klinische Studien zu MCOPS12 zu etablieren.</>,
+    details: <div className="space-y-4"><p>Für mehr Informationen siehe <a className="text-teal font-semibold hover:underline" href="https://ern-ithaca.eu/our-research-activities/calls-for-collaboration/rarb-natural-history-study/" target="_blank" rel="noreferrer">ERN ITHACA</a> oder <Link to={`${base}/natural-history-study`} className="text-teal font-semibold hover:underline">Natural History Study</Link>.</p><p>Seit Jahresbeginn 2026 wird die Studie um EEGs und Multi-Omics-Analysen (Proteomik und Metabolomik) zur Identifizierung von neuen Biomarkern erweitert.</p><p>Die Studie wird vom Kinderkrankenhaus CHU Sainte-Justine (Montréal, Kanada) koordiniert und gemeinschaftlich von A Cure for Sienna, A Cure for Sophia and Friends und Cure MCOPS12 finanziert.</p></div>,
+  },
+  {
+    period: "2024 – fortlaufend", title: "Drug-Repurposing-Studie in einem patientenspezifischen Zellmodell",
+    short: <>An Hand von Simons induzierten pluripotenten Stammzellen (iPSCs) wurde ein neuronales Zellmodell generiert und auf zelluläre Dysfunktionen (im Vergleich zu einem gesunden Zellmodell) untersucht. Nachdem zwei krankheitsrelevante Parameter (Readouts) erfolgreich etabliert werden konnten, startete im Sommer 2026 ein automatisiertes Screening von rund 10.000 Wirkstoffen (zugelassene Arzneimittel, Substanzen in klinischen Studien sowie Naturstoffe) in Simons Zellmodell.<br /><br />Das Studiendesign wurde von RareLabs (AlphaRose Therapeutics) entwickelt, die Durchführung des Screenings erfolgt am National Center for Advancing Translational Sciences (NCATS). Die Studie wird vollständig von A Cure for Sophia and Friends finanziert.</>,
+  },
+  {
+    period: "2026 – fortlaufend", title: "Untersuchung von Biomarkern und Behandlungsstrategien für MCOPS12",
+    short: <>Die Forschungsarbeiten werden am IGBMC (Arbeitsgruppe Dr. Wojciech Krezel) durchgeführt. Eine Doktorandin wird von A Cure for Sophia and Friends kofinanziert.</>,
+  },
+];
+
 export default function FundedRDPrograms({ lang }: { lang: Lang }) {
   const [open, setOpen] = useState<number | null>(null);
   const base = lang === "de" ? "/de" : "";
-  const timeline = makeTimeline(base);
+  const de = lang === "de";
+  const timeline = de ? makeGermanTimeline(base) : makeTimeline(base);
 
   return (
     <>
       <PageHero
         eyebrow={lang === "de" ? "Forschung & Wirkstoffentwicklung" : "Research"}
-        title={<>Research and <HeroAccent>Drug Development</HeroAccent></>}
-        sub="In close collaboration with our sister non-profit organizations A Cure for Sophia and Friends in the United States (founded in 2023) and A Cure for Sienna in Australia (founded in 2022), we've fundraised 600,000 € (as of June 2026) and are supporting seven research and drug development programs."
+        title={de ? <>Geförderte <HeroAccent>Forschungsprogramme</HeroAccent></> : <>Research and <HeroAccent>Drug Development</HeroAccent></>}
+        sub={de ? "In enger Zusammenarbeit mit unseren Partnerorganisationen A Cure for Sophia and Friends in den USA (gegründet 2023) und A Cure for Sienna in Australien (gegründet 2022) haben wir bis November 2026 bereits 650.000 € an Spendengeldern gesammelt. Damit unterstützen wir aktuell sieben Projekte im Bereich der Grundlagenforschung und Therapieentwicklung." : "In close collaboration with our sister non-profit organizations A Cure for Sophia and Friends in the United States (founded in 2023) and A Cure for Sienna in Australia (founded in 2022), we've fundraised 600,000 € (as of June 2026) and are supporting seven research and drug development programs."}
       />
 
       {/* Stats */}
@@ -165,7 +211,7 @@ export default function FundedRDPrograms({ lang }: { lang: Lang }) {
         <Reveal>
           <div className="grid grid-cols-2 sm:grid-cols-3 gap-4 sm:gap-6">
             {[
-              { label: lang === "de" ? "Eingeworben" : "Fundraised", value: 600000, prefix: "€ " },
+              { label: lang === "de" ? "Eingeworben" : "Fundraised", value: de ? 650000 : 600000, prefix: "€ " },
               { label: lang === "de" ? "Programme" : "Programs", value: 7 },
               { label: lang === "de" ? "Schwesterorganisationen" : "Sister organisations", value: 2 },
             ].map((s, i) => (
@@ -184,24 +230,24 @@ export default function FundedRDPrograms({ lang }: { lang: Lang }) {
       <section className="container-tight pb-12 space-y-6 text-foreground/85 leading-relaxed text-lg">
         <Reveal>
           <p>
-            In alignment with our scientific advisors we perform research studies to better understand the underlying disease mechanism and unravel this complex neurodevelopmental disorder. Based on this pivotal work we derived two pathways for a treatment:
+            {de ? "In Abstimmung mit unserem wissenschaftlichen Beirat führen wir Forschungsstudien durch, um die zugrundeliegenden Krankheitsmechanismen besser zu verstehen und diese komplexe neuronale Entwicklungsstörung zu entschlüsseln. Basierend auf diesen essenziellen Vorarbeiten verfolgen wir zwei Wege für eine Behandlung:" : "In alignment with our scientific advisors we perform research studies to better understand the underlying disease mechanism and unravel this complex neurodevelopmental disorder. Based on this pivotal work we derived two pathways for a treatment:"}
           </p>
         </Reveal>
         <Reveal delay={100}>
           <div className="grid md:grid-cols-2 gap-5">
             <div className="rounded-2xl border border-border bg-card p-6 hover:border-teal hover:-translate-y-1 transition-all duration-300 hover:shadow-xl">
               <div className="w-10 h-10 rounded-full bg-teal/15 text-teal font-display font-extrabold flex items-center justify-center mb-3">1</div>
-              <h3 className="font-display font-bold text-navy text-lg leading-snug">Drug repurposing studies</h3>
+              <h3 className="font-display font-bold text-navy text-lg leading-snug">{de ? "Wirkstoff-Neupositionierung (Drug Repurposing)" : "Drug repurposing studies"}</h3>
               <p className="text-foreground/80 mt-2 text-base">
-                in mouse models and a patient iPSC derived cell model for treatment of the neurological symptoms of MCOPS12.
+                {de ? "Darunter versteht man die Suche nach neuen therapeutischen Anwendungsgebieten von bereits zugelassenen oder sich in der klinischen Entwicklung befindlichen Medikamenten. Wir testen solche Wirkstoffe in MCOPS12-Mausmodellen sowie in einem patientenspezifischen Zellmodell (iPS-Zellen), um die neurologischen Symptome von MCOPS12 zu behandeln." : "in mouse models and a patient iPSC derived cell model for treatment of the neurological symptoms of MCOPS12."}
               </p>
             </div>
             <div className="rounded-2xl border border-border bg-card p-6 hover:border-teal hover:-translate-y-1 transition-all duration-300 hover:shadow-xl">
               <div className="w-10 h-10 rounded-full bg-amber/20 text-amber font-display font-extrabold flex items-center justify-center mb-3">2</div>
-              <h3 className="font-display font-bold text-navy text-lg leading-snug">RNA therapy (ASO)</h3>
+              <h3 className="font-display font-bold text-navy text-lg leading-snug">{de ? "Eine personalisierte RNA-Therapie (Antisense-Oligonukleotid, ASO)" : "RNA therapy (ASO)"}</h3>
               <p className="text-foreground/80 mt-2 text-base">
-                A disease-modifying <strong>antisense oligonucleotide (ASO)</strong> to tackle the genetic root cause of MCOPS12 and improve neurological symptoms. To learn more, click here:{" "}
-                <Link to={`${base}/simons-aso-therapy`} className="text-teal font-semibold hover:underline">Simon's ASO therapy</Link>.
+                {de ? <>Dieser Ansatz bekämpft die genetische Ursache von MCOPS12 direkt an der Wurzel, mit dem Ziel die neurologischen Symptome zu lindern. Mehr dazu: </> : <>A disease-modifying <strong>antisense oligonucleotide (ASO)</strong> to tackle the genetic root cause of MCOPS12 and improve neurological symptoms. To learn more, click here: </>}
+                <Link to={`${base}/simons-aso-therapy`} className="text-teal font-semibold hover:underline">{de ? "Simons ASO Therapie" : "Simon's ASO therapy"}</Link>.
               </p>
             </div>
           </div>
@@ -211,7 +257,7 @@ export default function FundedRDPrograms({ lang }: { lang: Lang }) {
 
       {/* Timeline */}
       <section className="container-tight pb-24">
-        <SectionTitle eyebrow={lang === "de" ? "Meilensteine" : "Milestones"} title="Research & Drug Development Milestones" />
+        <SectionTitle eyebrow={lang === "de" ? "Meilensteine" : "Milestones"} title={de ? "Meilensteine unserer Forschung & Therapieentwicklung" : "Research & Drug Development Milestones"} />
         <p className="text-sm text-foreground/60 mb-6 -mt-4">
           {lang === "de" ? "Klicken Sie auf einen Eintrag für mehr Informationen." : "Click an entry for more information."}
         </p>

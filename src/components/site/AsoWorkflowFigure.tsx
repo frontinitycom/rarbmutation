@@ -44,8 +44,8 @@ export function AsoWorkflowFigure({ lang, caption = true }: { lang: Lang; captio
           status: "ongoing",
           statusLabel: "Laufend, 2. Hälfte 2026",
           blocks: [
-            { heading: "1. Studie: 6 ASO-Wirkstoffe", body: <>Akute Toxizität · Bioverteilung im Gehirn</> },
-            { heading: "2. Studie: finaler ASO-Wirkstoff", body: <>Chronische Toxizität · Pharmakokinetik · Maximal verträgliche Dosis für die klinische Studie</> },
+            { heading: "1. Studie: Akute Toxizität · Bioverfügbarkeit", body: <>6 ASO-Wirkstoffe</> },
+            { heading: "2. Studie: Finales ASO-Medikament", body: <>Chronische Toxizität · Pharmakokinetik · Maximal verträgliche Dosis für die klinische Studie</> },
           ],
         },
         {
@@ -54,7 +54,7 @@ export function AsoWorkflowFigure({ lang, caption = true }: { lang: Lang; captio
           status: "planned",
           statusLabel: "In Vorbereitung",
           blocks: [
-            { heading: "Klinische Studie", body: <>Named-Patient-Use, durchgeführt in Österreich · intrathekale Verabreichung</> },
+            { heading: "Klinische Studie", body: <>Individueller Heilversuch in Österreich · intrathekale Verabreichung</> },
             { heading: "Erwartete Wirkung", body: <>Die Behandlung wird voraussichtlich sicher und gut verträglich sein · verbesserte Hirnfunktion durch Knockdown des mutierten <em>RARB</em> · Reduktion der Bewegungsstörungen · verbesserte kognitive Fähigkeiten</> },
 
           ],
