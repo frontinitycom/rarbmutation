@@ -16,15 +16,15 @@ export default function Donate({ lang }: { lang: Lang }) {
     <>
       <PageHero eyebrow={de ? "Spenden" : "Donate"}
         title={de
-          ? <>Mit Ihrer Hilfe kommen wir einer lebensverändernden <HeroAccent>Therapie</HeroAccent> näher. Jede Spende macht einen Unterschied.</>
+          ? <>Gemeinsam können wir das Unmögliche möglich machen und eine lebensverändernde <HeroAccent>Therapie</HeroAccent> entwickeln. Jeder Beitrag zählt.</>
           : <>With your help, we can move closer to a life-changing <HeroAccent>therapy</HeroAccent>. Every donation makes a difference.</>} />
 
       <section className="container-tight pb-12">
         <div className="bg-card border border-border rounded-3xl p-8 sm:p-10 shadow-[var(--shadow-card)]">
-          <ProgressBar raised={donationGoal.raised} goal={donationGoal.goal} />
+          <ProgressBar lang={lang} raised={donationGoal.raised} goal={donationGoal.goal} />
           <p className="text-sm text-foreground/80 mt-4 leading-relaxed">
             {de
-              ? "Mit Ihrer finanziellen Unterstützung können wir die Toxizitätsstudien abschließen und ein ASO-Medikament in klinischer Qualität für Simon herstellen."
+              ? "Mit deiner Unterstützung können wir die Toxikologie-Studien finanzieren und für Simon das ASO-Medikament herstellen, auf das er so dringend wartet."
               : "With your financial support, we can complete the toxicology studies and produce a clinical grade ASO drug for Simon."}
           </p>
         </div>
@@ -106,18 +106,18 @@ export default function Donate({ lang }: { lang: Lang }) {
               </h3>
               <p className="mt-4 text-foreground/85 leading-relaxed">
                 {de
-                  ? "Cure MCOPS12 ist eine in Österreich registrierte gemeinnützige Organisation und ist berechtigt, steuerlich absetzbare Spenden zu empfangen (Registrierungsnummer: FW-22429)."
+                  ? "Cure MCOPS12 ist eine registrierte spendenbegünstigte Einrichtung in Österreich und berechtigt, steuerlich absetzbare Spenden entgegenzunehmen (Registrierungsnummer: FW-22429)."
                   : "Cure MCOPS12 is a registered nonprofit organization in Austria and is authorized to receive tax-deductible donations (registration number: FW-22429)."}
               </p>
               <p className="mt-3 text-foreground/85 leading-relaxed">
                 {de
-                  ? <>Wenn Sie eine <strong>Privatperson</strong> sind, die in Österreich einkommensteuerpflichtig ist, und Ihre Spende geltend machen möchten, füllen Sie bitte das folgende Formular aus:</>
+                  ? <>Wenn Sie als <strong>Privatperson</strong> in Österreich lohn- oder einkommensteuerpflichtig sind und Ihre Spende steuerlich geltend machen möchten, füllen Sie bitte das folgende Formular aus:</>
                   : <>If you are an <strong>individual</strong> liable for income tax in Austria and would like to claim your donation, please complete the following form:</>}
               </p>
 
               <Collapsible className="mt-5">
                 <CollapsibleTrigger className="group inline-flex items-center gap-2 px-5 py-3 rounded-full bg-amber text-navy font-semibold hover:bg-amber-deep transition shadow-sm text-left">
-                  {de ? "Ich möchte meine Spende von der Steuer absetzen" : "I want to deduct my donation from tax"}
+                  {de ? "Ich möchte meine Spende steuerlich absetzen" : "I want to deduct my donation from tax"}
                   <ChevronDown className="w-4 h-4 transition-transform group-data-[state=open]:rotate-180 shrink-0" />
                 </CollapsibleTrigger>
                 <CollapsibleContent className="mt-5">
@@ -127,13 +127,13 @@ export default function Donate({ lang }: { lang: Lang }) {
 
               <p className="mt-6 text-sm text-foreground/85 leading-relaxed">
                 {de
-                  ? <>Wenn Ihr <strong>Unternehmen</strong> in Österreich körperschaftsteuerpflichtig ist und Sie Ihre Spende geltend machen möchten, können Sie diese als Betriebsausgabe in Ihrer jährlichen Steuererklärung absetzen.</>
+                  ? <>Wenn Ihr <strong>Unternehmen</strong> in Österreich der Körperschafts- oder Einkommenssteuer unterliegt und Sie Ihre Spende geltend machen wollen, können Sie diese in Ihrer jährlichen Steuererklärung als Betriebsausgabe absetzen.</>
                   : <>If your <strong>company</strong> is subject to corporate income tax in Austria and you wish to claim your donation, you can deduct it as a business expense ("Betriebsausgabe") in your annual tax return.</>}
               </p>
 
               <p className="mt-4 text-sm text-foreground/85 leading-relaxed">
                 {de
-                  ? <>Hinweis: Nur Spenden per <strong>Banküberweisung</strong>, <strong>Kreditkarte</strong> oder <strong>PayPal</strong> sind steuerlich absetzbar.</>
+                  ? <>Bitte beachten Sie, dass nur Spenden per <strong>Banküberweisung</strong>, <strong>Kreditkarte</strong> oder <strong>PayPal</strong> steuerlich absetzbar sind.</>
                   : <>Please note that only donations made via <strong>bank transfer</strong>, <strong>credit card</strong>, or <strong>PayPal</strong> are eligible for tax deduction.</>}
               </p>
             </div>

@@ -303,7 +303,7 @@ export default function Home({ lang }: { lang: Lang }) {
         <div className="container-tight">
           <Reveal>
             <div className="bg-white rounded-3xl border border-border p-8 sm:p-12 shadow-[var(--shadow-card)]">
-              <ProgressBar raised={donationGoal.raised} goal={donationGoal.goal} />
+              <ProgressBar lang={lang} raised={donationGoal.raised} goal={donationGoal.goal} />
               <p className="mt-6 text-lg text-balance">{tr.home.donateBar}</p>
               <div className="mt-6 flex flex-wrap gap-3">
                 <Link

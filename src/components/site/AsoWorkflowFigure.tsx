@@ -44,7 +44,7 @@ export function AsoWorkflowFigure({ lang, caption = true }: { lang: Lang; captio
           status: "ongoing",
           statusLabel: "Laufend, 2. Hälfte 2026",
           blocks: [
-            { heading: "1. Studie: Akute Toxizität · Bioverfügbarkeit", body: <>6 ASO-Wirkstoffe</> },
+            { heading: "1. Studie", body: <>Akute Toxizität · Bioverfügbarkeit</> },
             { heading: "2. Studie: Finales ASO-Medikament", body: <>Chronische Toxizität · Pharmakokinetik · Maximal verträgliche Dosis für die klinische Studie</> },
           ],
         },
@@ -221,7 +221,7 @@ export function AsoWorkflowFigure({ lang, caption = true }: { lang: Lang; captio
         <figcaption className="text-sm text-foreground/70 p-4 border-t border-border">
           <strong className="text-navy">{de ? "Abbildung 2:" : "Figure 2:"}</strong>{" "}
           {de
-            ? "Entwicklungs-Workflow der allelspezifischen ASO-Therapie — personalisiert für Simon, die zugrundeliegende Strategie ist aber auf andere MCOPS12-Patient:innen übertragbar."
+            ? "Entwicklungs-Workflow der allelspezifischen ASO-Therapie — personalisiert für Simon, übertragbar auf viele MCOPS12-Patient:innen."
             : "Allele-specific ASO therapy development workflow — personalized for Simon, but a blueprint for many MCOPS12 patients."}
         </figcaption>
       )}

@@ -13,9 +13,9 @@ export default function JoinNaturalHistoryStudy({ lang }: { lang: Lang }) {
 
   const features = de
     ? [
-        { icon: ClipboardList, t: "Jährliche Fragebögen", d: "Teilnehmer- und Arzt-Fragebögen sowie das Hochladen von MRT-Bildern und Patientenvideos." },
-        { icon: Activity, t: "Erweiterte Biomarker (ab 2026)", d: "EEG sowie metabolomische und proteomische Analysen aus Blutplasmaproben." },
-        { icon: Users, t: "Offen für alle Altersgruppen", d: "Personen jeden Alters, aus jedem Land, mit pathogenen oder wahrscheinlich pathogenen RARB-Varianten können teilnehmen." },
+        { icon: ClipboardList, t: "Jährliche Fragebögen", d: "Fragebögen für Teilnehmende und Ärzt:innen sowie das Hochladen von MRT-Bildern und Patient:innenvideos." },
+        { icon: Activity, t: "Biomarker Studien (seit 2026)", d: "EEG und Analysen von Blutplasmaproben" },
+        { icon: Users, t: "Teilnahmeberechtigt", d: "Personen jeden Alters, aus allen Ländern, bei denen pathogene oder wahrscheinlich pathogene Varianten im RARB-Gen nachgewiesen wurden." },
       ]
     : [
         { icon: ClipboardList, t: "Annual questionnaires", d: "Participant and physician questionnaires plus uploads of brain MRIs and short participant videos." },
@@ -28,10 +28,10 @@ export default function JoinNaturalHistoryStudy({ lang }: { lang: Lang }) {
       <PageHero
         eyebrow={de ? "Familien" : "FAMILIES"}
         title={de
-          ? <>Nimm an der Natural History <HeroAccent>Study</HeroAccent> teil</>
+          ? <>Teilnahme an der Natural History <HeroAccent>Study</HeroAccent></>
           : <>Join the Natural History <HeroAccent>Study</HeroAccent></>}
         sub={de
-          ? "In Zusammenarbeit mit A Cure for Sophia and Friends, A Cure for Sienna und Cure MCOPS12 hat das CHU Sainte-Justine 2024 die MCOPS12 (RARB) Natural History Study gestartet."
+          ? "In Zusammenarbeit mit den Organisationen A Cure for Sophia and Friends, A Cure for Sienna und Cure MCOPS12 hat das CHU Sainte-Justine im Jahr 2024 zu MCOPS12 (RARB) eine Natural History Study ins Leben gerufen."
           : "In collaboration with A Cure for Sophia and Friends, A Cure for Sienna and Cure MCOPS12, CHU Sainte-Justine launched the MCOPS12 (RARB) Natural History Study in 2024."}
       />
 
@@ -39,29 +39,29 @@ export default function JoinNaturalHistoryStudy({ lang }: { lang: Lang }) {
         <Reveal>
           <LeadParagraph>
             {de
-              ? "Eine Natural History Study ist eine medizinische Studie, die Forscher:innen hilft zu verstehen, wie sich eine Erkrankung über die Zeit entwickelt und verändert. Ziel ist es, mehr darüber zu lernen, wie die Erkrankung Betroffene beeinflusst — als Grundlage für eine bessere Versorgung und zukünftige Therapien."
+              ? "Als „Natural History Study“ wird eine medizinische Studie bezeichnet, die Forschenden hilft zu verstehen, wie sich eine Erkrankung über die Zeit entwickelt und verändert. Ihr Ziel ist es, mehr darüber zu erfahren, wie sich die Erkrankung auf den Einzelnen auswirkt, um so in Zukunft eine bessere Versorgung und neue Behandlungsmethoden entwickeln zu können."
               : "A natural history study is a type of medical study that helps researchers understand how a disease develops and changes over time in a group of patients. Its purpose is to learn more about how the condition affects individuals, so that better care and treatments can be developed in the future."}
           </LeadParagraph>
         </Reveal>
         <div className="space-y-5 text-foreground/85 leading-relaxed text-lg pl-1">
           <p>
             {de
-              ? "Diese Art von Studie testet keine neuen Medikamente oder Therapien. Stattdessen wird der natürliche Verlauf der Erkrankung sorgfältig beobachtet und dokumentiert."
+              ? "Bei dieser Art von Studie werden keine neuen Medikamente oder Therapien getestet. Stattdessen liegt der Fokus darauf, die Erkrankung in ihrem natürlichen Verlauf sorgfältig zu beobachten und zu dokumentieren."
               : "This type of study does not involve testing new drugs or treatments. Instead, it focuses on carefully observing and documenting the disease as it naturally progresses."}
           </p>
           <p>
             {de
-              ? "Gerade bei seltenen Erkrankungen wie MCOPS12 sind Natural History Studies besonders wichtig. Da die Zahl der Betroffenen klein ist und die Symptome stark variieren können, sind diese Studien ein vielversprechender Weg, die Erkrankung besser zu verstehen — und sie liefern die Ausgangsdaten für eine klinische Studie."
+              ? "Gerade bei seltenen Erkrankungen wie MCOPS12 sind Natural History Studies besonders wichtig. Da die Zahl der Betroffenen klein ist und die Symptome stark variieren können, sind diese Studien ein vielversprechender Ansatz zu einem besseren Verständnis der Erkrankung. Zudem liefern sie essenzielle Basisdaten für klinische Studien."
               : "Natural history studies are especially important for rare diseases like MCOPS12. Since the number of affected individuals is small and symptoms can vary widely, these studies are a promising path for a better understanding of a disease as well as generating baseline data for a clinical trial."}
           </p>
           <p>
             {de
-              ? <>Die MCOPS12 Natural History Study erfasst Basisdaten sowie Beurteilungen der neurologischen Entwicklung und Motorik. Teilnehmen können Personen jeden Alters, aus jedem Land, die pathogene oder wahrscheinlich pathogene Varianten im <span className="italic">RARB</span>-Gen tragen.</>
+              ? <>Die MCOPS12 Natural History Study erfasst Basisdaten sowie Untersuchungen der Entwicklung und der motorischen Fähigkeiten. Teilnahmeberechtigt sind Personen jeden Alters, aus allen Ländern, bei denen pathogene oder wahrscheinlich pathogene Varianten im <span className="italic">RARB</span>-Gen nachgewiesen wurden.</>
               : <>The MCOPS12 Natural History Study collects baseline data and assessments of neurodevelopment and motor skills. Individuals of any age, from any country, carrying pathogenic or likely pathogenic variants in the <span className="italic">RARB</span> gene are eligible to participate.</>}
           </p>
           <p>
             {de
-              ? "Die Studie umfasst jährliche Teilnehmer- und Arztfragebögen sowie das Hochladen von MRT-Aufnahmen des Gehirns und Patientenvideos. 2026 wurde die Studie um Biomarker-Forschung erweitert — darunter EEG sowie metabolomische und proteomische Analysen aus Blutplasmaproben."
+              ? "Die Studie umfasst jährliche Fragebögen für Teilnehmende und Ärzt:innen sowie das Hochladen von MRT-Aufnahmen des Gehirns und Patient:innenvideos. Im Jahr 2026 wurde die Studie um Biomarker-Studien erweitert, die sowohl EEGs als auch metabolomische und proteomische Analysen von Blutplasmaproben der Betroffenen beinhalten."
               : "The study entails annual participant and physician questionnaires, as well as uploading brain MRIs and participant videos. In 2026, the study was expanded to include biomarker research, comprising EEG as well as metabolomic and proteomic analyses of patient blood plasma samples."}
           </p>
         </div>
@@ -88,10 +88,10 @@ export default function JoinNaturalHistoryStudy({ lang }: { lang: Lang }) {
       <section className="container-tight pb-12">
         <Reveal>
           <div className="bg-gradient-to-br from-navy to-navy-deep text-white rounded-3xl p-10 shadow-[var(--shadow-card)]">
-            <SectionTitle eyebrow={de ? "INTERESSIERT?" : "FAMILIES"} title={de ? "Behandeln Sie eine:n Patient:in mit MCOPS12?" : "Interested?"} light />
+            <SectionTitle eyebrow={de ? "FAMILIEN" : "FAMILIES"} title={de ? "Interesse?" : "Interested?"} light />
             <p className="text-white/90 leading-relaxed -mt-2">
               {de
-                ? "Bitte kontaktieren Sie Valerie Chu, genetische Beraterin und Studienkoordinatorin, CHU Sainte-Justine."
+                ? "Kontaktiere Valerie Chu, Genetische Beraterin und Studienkoordinatorin, CHU Sainte-Justine"
                 : "Please contact Valerie Chu, genetic counsellor and study coordinator, CHU Sainte-Justine."}
             </p>
             <a
@@ -126,7 +126,7 @@ export default function JoinNaturalHistoryStudy({ lang }: { lang: Lang }) {
             <div className="flex-1">
               <p className="text-xs uppercase tracking-wider font-semibold text-teal mb-1">PDF</p>
               <h4 className="font-display text-lg font-bold text-navy">
-                {de ? "Studien-Flyer herunterladen" : "Download the study flyer"}
+                Download the study flyer
               </h4>
               <p className="text-sm text-foreground/70 mt-1">Flyer — RARB (MCOPS12) Natural History Study.pdf</p>
             </div>
@@ -145,7 +145,7 @@ export default function JoinNaturalHistoryStudy({ lang }: { lang: Lang }) {
             <div className="flex-1">
               <p className="text-xs uppercase tracking-wider font-semibold text-amber-deep mb-1">{de ? "Webinar 2024" : "2024 webinar"}</p>
               <h4 className="font-display text-lg font-bold text-navy">
-                {de ? "Präsentation des MCOPS12-Familien-Webinars" : "Presentation from our 2024 MCOPS12 families webinar"}
+                Presentation from our 2024 MCOPS12 families webinar
               </h4>
               <p className="text-sm text-foreground/70 mt-1">RARB Natural History Study_V. Chu_2024.pdf</p>
             </div>

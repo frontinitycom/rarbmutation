@@ -26,7 +26,7 @@ export function Placeholder({ label, className = "aspect-[4/3]", src, objectPosi
 
 import { useInView, Counter } from "@/components/site/Reveal";
 
-export function ProgressBar({ raised, goal, light }: { raised: number; goal: number; light?: boolean }) {
+export function ProgressBar({ raised, goal, light, lang = "en" }: { raised: number; goal: number; light?: boolean; lang?: "de" | "en" }) {
   const pct = Math.min(100, Math.round((raised / goal) * 100));
   const { ref, inView } = useInView<HTMLDivElement>();
   const textPrimary = light ? "text-white" : "text-navy";
@@ -37,9 +37,9 @@ export function ProgressBar({ raised, goal, light }: { raised: number; goal: num
       <div className="flex items-end justify-between mb-2 text-sm font-medium">
         <div className="flex flex-col">
           <Counter to={raised} prefix="€" duration={1500} className={`text-2xl font-display font-bold ${textPrimary}`} />
-          <span className={`${textMuted} mt-0.5`}>raised</span>
+          <span className={`${textMuted} mt-0.5`}>{lang === "de" ? "gesammelt" : "raised"}</span>
         </div>
-        <span className={textMuted}>of €{goal.toLocaleString("de-AT")} goal</span>
+        <span className={textMuted}>{lang === "de" ? "von" : "of"} €{goal.toLocaleString("de-AT")} {lang === "de" ? "Spendenziel" : "goal"}</span>
       </div>
       <div className={`h-3 rounded-full ${trackBg} overflow-hidden`}>
         <div

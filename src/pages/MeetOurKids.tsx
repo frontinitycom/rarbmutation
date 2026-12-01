@@ -41,7 +41,7 @@ export default function MeetOurKids({ lang }: { lang: Lang }) {
     <>
       <PageHero eyebrow={de ? "Unsere Kinder" : "Our kids"} title={de ? <>Unsere <HeroAccent>Kinder</HeroAccent></> : <>Meet Our <HeroAccent>Kids</HeroAccent></>}
         sub={de
-          ? "Das sind die Gesichter hinter unserer Mission. Jedes Kind mit MCOPS12 hat seine eigene Geschichte – und jede dieser Geschichten ist der Grund, warum wir kämpfen."
+          ? "Die Kinder mit MCOPS12 stehen im Mittelpunkt unserer gesamten Arbeit. Jedes Kind schreibt seine eigene Geschichte und jede dieser Geschichten motiviert uns Tag für Tag eine Therapie zu entwickeln."
           : "These are the faces behind our mission. Every child with MCOPS12 has a unique story — and every story is why we fight."} />
 
       <section className="container-wide pb-24">

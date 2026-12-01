@@ -1,5 +1,7 @@
 import { Helmet } from "react-helmet-async";
 import { useLocation } from "react-router-dom";
+import { languagePath } from "@/lib/language";
+import { kidsProfiles } from "@/content/kidsProfiles";
 import type { Lang } from "@/content/site";
 
 const SITE = "https://rarbmutation.lovable.app";
@@ -87,9 +89,13 @@ const meta: Record<string, { en: Meta; de: Meta }> = {
     en: { title: "Drug Repurposing for MCOPS12", description: "Testing existing approved drugs in MCOPS12 mouse and cell models to fast-track symptomatic treatments for patients." },
     de: { title: "Wirkstoff-Repurposing für MCOPS12", description: "Test zugelassener Wirkstoffe in MCOPS12-Maus- und Zellmodellen für eine schnelle symptomatische Therapie." },
   },
+  "simons-aso-therapy": {
+    en: { title: "Simon's Personalized ASO Therapy — Hope for MCOPS12", description: "Learn how an allele-specific RNA therapy is being developed for Simon and how the development approach can help other children living with MCOPS12." },
+    de: { title: "Simons personalisierte ASO-Therapie — Hilfe für MCOPS12", description: "Erfahre, wie eine allelspezifische RNA-Therapie für Simon entwickelt wird und wie der Entwicklungsansatz auch anderen Kindern mit MCOPS12 helfen kann." },
+  },
   "aso-therapy": {
-    en: { title: "Simon's ASO Therapy — RNA Treatment for MCOPS12", description: "An antisense oligonucleotide (ASO) therapy designed to silence the mutated RARB allele and treat the genetic cause of MCOPS12." },
-    de: { title: "Simons ASO-Therapie — RNA-Behandlung für MCOPS12", description: "Eine Antisense-Oligonukleotid-Therapie, die das mutierte RARB-Allel ausschaltet und die genetische Ursache von MCOPS12 behandelt." },
+    en: { title: "N-of-1 ASO Therapy — Personalized RNA for MCOPS12", description: "An antisense oligonucleotide (ASO) therapy designed to silence the mutated RARB allele and treat the genetic cause of MCOPS12." },
+    de: { title: "N-of-1 ASO-Therapie — Personalisierte RNA bei MCOPS12", description: "Eine Antisense-Oligonukleotid-Therapie, die das mutierte RARB-Allel ausschaltet und die genetische Ursache von MCOPS12 behandelt." },
   },
   "our-story": {
     en: { title: "Our Story — How Cure MCOPS12 Started", description: "How a family's diagnosis became a global nonprofit working to cure MCOPS12 — Simon's story and the founding of Cure MCOPS12." },
@@ -127,14 +133,25 @@ function keyFromPath(pathname: string, lang: Lang): string {
 export default function RouteSeo({ lang }: { lang: Lang }) {
   const { pathname } = useLocation();
   const key = keyFromPath(pathname, lang);
-  const entry = meta[key]?.[lang] ?? meta["/"][lang];
-  const canonical = `${SITE}${pathname.replace(/\/+$/, "") || "/"}`;
+  const canonicalKey = key === "achievements" ? "simons-aso-therapy" : key === "organisation" ? "vereinsorgane" : key;
+  const kid = kidsProfiles.find((profile) => `meet-our-kids/${profile.slug}` === key);
+  const entry = kid ? {
+    title: lang === "de" ? `${kid.name} — Eine Kindergeschichte mit MCOPS12 | Cure MCOPS12` : `${kid.name}'s Story — Living with MCOPS12 | Cure MCOPS12`,
+    description: lang === "de" ? `Lerne ${kid.name} kennen: Die Familie erzählt vom Leben mit MCOPS12, den täglichen Herausforderungen und ihren Hoffnungen für eine Therapie dieser seltenen Erkrankung.` : `Meet ${kid.name} and read the family's account of living with MCOPS12, everyday challenges and their hopes for a treatment for this ultra-rare genetic condition.`,
+  } : meta[canonicalKey]?.[lang] ?? meta["/"][lang];
+  const cleanPath = canonicalKey === "/" ? "/" : `/${canonicalKey}`;
+  const canonical = `${SITE}${languagePath(cleanPath, lang)}`;
   return (
     <Helmet>
       <html lang={lang} />
       <title>{entry.title}</title>
       <meta name="description" content={entry.description} />
       <link rel="canonical" href={canonical} />
+      <link rel="alternate" hrefLang="en" href={`${SITE}${languagePath(cleanPath, "en")}`} />
+      <link rel="alternate" hrefLang="de" href={`${SITE}${languagePath(cleanPath, "de")}`} />
+      <link rel="alternate" hrefLang="x-default" href={`${SITE}${languagePath(cleanPath, "en")}`} />
+      <meta property="og:locale" content={lang === "de" ? "de_AT" : "en_US"} />
+      <meta name="twitter:card" content="summary_large_image" />
       <meta property="og:title" content={entry.title} />
       <meta property="og:description" content={entry.description} />
       <meta property="og:url" content={canonical} />

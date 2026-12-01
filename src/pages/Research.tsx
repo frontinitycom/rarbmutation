@@ -141,6 +141,14 @@ const findings = [
   },
 ];
 
+
+const findingsDe = [
+ { title: "Verhaltensstudien", body: <>Verhaltensstudien an <em>Rarb</em><sup>R387C/+</sup> und <em>Rarb</em><sup>L402P/+</sup> Mäusen zeigen progrediente motorische Defizite, Hyperaktivität und kognitive Beeinträchtigungen, was die klinischen Phänotypen von MCOPS12-Patient:innen mit diesen Varianten rekapitulieren.</> },
+ { title: "Selektiver Verlust von D2R-MSNs", body: <>Auf zellulärer Ebene zeigt das Striatum einen selektiven Verlust von D2R-MSNs, während die D1R-MSN-Populationen erhalten bleiben.</> },
+ { title: "Dominant-negativer Mechanismus", body: <>Transcriptomics Studien des Striatums zeigen, dass in beiden Mausmodellen mutmaßliche RARB-Zielgene überwiegend runterreguliert sind. Zudem weisen sie eine transkriptionelle Signatur auf, die ausgeprägter ist als bei <em>Rarb</em>-Knockout-Mäusen (<em>Rarb</em><sup>-/-</sup>), was einen dominant-negativen Mechanismus in vivo bestätigt. Auffallend ist, dass sich sowohl die transkriptionellen Veränderungen als auch die selektive Vulnerabilität der D2R-MSNs mit Befunden aus Chorea Huntington Mausmodellen überschneiden. Dies deutet auf gemeinsame Signalwege der striatalen Dysfunktion bei Chorea Huntington und MCOPS12 hin.</> },
+ { title: "Allelspezifischer Knockdown", body: <>Im Gegensatz dazu zeigen <em>Rarb</em><sup>+/-</sup> Mäuse keine nachweisbaren Phänotypen. Dies steht im Einklang mit Beobachtungen bei Personen, die nur ein funktionelles <em>RARB</em>-Allel tragen, und unterstützt das Konzept, dass ein allelspezifischer Knockdown des mutierten <em>RARB</em> – beispielsweise durch eine ASO-Therapie – eine vielversprechende therapeutische Strategie für MCOPS12 darstellt.</> },
+];
+
 export default function Research({ lang }: { lang: Lang }) {
   const de = lang === "de";
   return (
@@ -168,7 +176,7 @@ export default function Research({ lang }: { lang: Lang }) {
                 : "From RARB biology to patient-specific mouse models and iPSC-derived neurons — our three research pillars are advancing MCOPS12 science."}
             </p>
             <div className="flex flex-wrap gap-2 pt-2">
-              {["RARB gene", "Striatum", "Mouse models", "iPSC neurons"].map((b) => (
+              {(de ? ["RARB-Gen", "Striatum", "Mausmodelle", "iPSC-Neuronen"] : ["RARB gene", "Striatum", "Mouse models", "iPSC neurons"]).map((b) => (
                 <span key={b} className="inline-flex items-center gap-1.5 rounded-full bg-white border border-border px-3 py-1 text-xs font-semibold text-navy">
                   <span className="w-1.5 h-1.5 rounded-full bg-teal" /> {b}
                 </span>
@@ -181,9 +189,10 @@ export default function Research({ lang }: { lang: Lang }) {
       <section className="container-tight py-16 space-y-20">
         {/* Section 1 — RARB biology */}
         <article className="space-y-5 text-lg leading-relaxed text-foreground/85">
-          <SectionTitle eyebrow={de ? "Grundlagen" : "Background"} title="Overview of RARB biology" />
+          <SectionTitle eyebrow={de ? "Grundlagen" : "Background"} title={de ? "Die biologische Rolle von RARB" : "Overview of RARB biology"} />
           <p>
-            <strong className="text-navy">Retinoic acid receptor beta (RARB)</strong> is a transcription factor
+            {de ? <>Retinsäure-Rezeptor Beta (RARB) ist ein Transkriptionsfaktor, der durch das <em>RARB</em>-Gen kodiert wird. Das Protein wird im menschlichen Körper weitflächig exprimiert, wobei besonders hohe Konzentrationen im Gehirn und im Auge nachzuweisen sind (<a href="https://www.proteinatlas.org/ENSG00000077092-RARB" target="_blank" rel="noreferrer" className="text-teal underline">The Human Protein Atlas – RARB</a>). RARB bildet Heterodimere mit Retinoid-X-Rezeptoren (RXRs) um die Bindung an spezifische DNA-Sequenzen, sogenannte Retinsäure-Response-Elemente (RAREs), zu ermöglichen. Nach der Aktivierung durch Retinsäure (der biologisch aktiven Form von Vitamin A) moduliert RARB mithilfe von Koregulatoren die Transkription benachbarter Gene (<a href="https://www.sciencedirect.com/science/article/abs/pii/S0098299714000788?via%3Dihub" target="_blank" rel="noreferrer" className="text-teal underline">di Masi et al. 2015</a>).</> : <>
+<strong className="text-navy">Retinoic acid receptor beta (RARB)</strong> is a transcription factor
             encoded by the <em>RARB</em> gene. It is widely expressed throughout the human body, with
             particularly high levels in the brain and eye (
             <a href="https://www.proteinatlas.org/ENSG00000077092-RARB" target="_blank" rel="noreferrer" className="text-teal underline">
@@ -199,9 +208,11 @@ export default function Research({ lang }: { lang: Lang }) {
               di Masi et al. 2015
             </a>
             ).
+            </>}
           </p>
           <p>
-            Tight regulation of the retinoic acid pathway is critical for the development of multiple organs in
+            {de ? <>Eine präzise Regulation des Retinsäure-Signalwegs ist entscheidend für die Entwicklung mehrerer Organe bei Mensch und Tier. Besonders wichtige Rollen spielt sie bei der Augenentwicklung sowie bei der Formation striataler Projektionssysteme im Gehirn (<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6605468/" target="_blank" rel="noreferrer" className="text-teal underline">Rataj-Baniowska et al., 2015</a>).</> : <>
+Tight regulation of the retinoic acid pathway is critical for the development of multiple organs in
             both humans and animals, with particularly important roles in{" "}
             <strong className="text-navy">eye development</strong> and formation of{" "}
             <strong className="text-navy">striatal projection systems</strong> in the brain (
@@ -209,23 +220,27 @@ export default function Research({ lang }: { lang: Lang }) {
               Rataj-Baniowska et al., 2015
             </a>
             ).
+            </>}
           </p>
         </article>
 
         {/* Section 2 — Genetics & pathophysiology */}
         <article className="space-y-6 text-lg leading-relaxed text-foreground/85">
-          <SectionTitle eyebrow={de ? "Krankheitsmechanismus" : "Disease mechanism"} title="Genetics and pathophysiology of MCOPS12" />
+          <SectionTitle eyebrow={de ? "Krankheitsmechanismus" : "Disease mechanism"} title={de ? "Genetik und Pathophysiologie von MCOPS12" : "Genetics and pathophysiology of MCOPS12"} />
           <p>
-            Pathogenic dominant mutations in the <em>RARB</em> gene cause syndromic microphthalmia 12 (
+            {de ? <>Pathogene dominante Mutationen im <em>RARB</em>-Gen verursachen syndromale Mikrophthalmie 12 (MCOPS12), auch bezeichnet als RARB-assoziierte Erkrankung (engl. RARB-related disorder, RARB-RD). Das Krankheitsbild ist durch entwicklungsbedingte Augenanomalien, Hypotonie und früh einsetzende, progressive Bewegungsstörungen (Dystonie und/oder Spastik) gekennzeichnet.</> : <>
+Pathogenic dominant mutations in the <em>RARB</em> gene cause syndromic microphthalmia 12 (
             <strong className="text-navy">MCOPS12</strong>), also referred to as{" "}
             <strong className="text-navy"><em>RARB</em>-related disorder (RARB-RD)</strong>. The condition is
             characterized by <strong className="text-navy">developmental eye anomalies</strong>,{" "}
             <strong className="text-navy">hypotonia</strong>, and{" "}
             <strong className="text-navy">early-onset progressive movement disorders</strong> (dystonia and/or
             spasticity).
+            </>}
           </p>
           <p>
-            Several dozen pathogenic variants are described in literature, with the recurrent{" "}
+            {de ? <>In der Literatur sind mehrere Dutzend pathogene Varianten beschrieben, wobei die Variante p.R387C etwa 30 % der Fälle ausmacht. In-vitro-Transfektionsstudien klassifizierten diese Varianten entweder als Gain-of-Function (GOF), welche die Retinsäure-induzierte Transkriptionsaktivität erhöhen, oder als Loss-of-Function (LOF), welche einen dominant-negativen Mechanismus aufweisen (<a href="https://www.gimjournal.org/article/S1098-3600(23)00869-9/fulltext" target="_blank" rel="noreferrer" className="text-teal underline">Caron et al. 2023</a>).</> : <>
+Several dozen pathogenic variants are described in literature, with the recurrent{" "}
             <strong className="text-navy">p.R387C</strong> variant accounting for{" "}
             <strong className="text-navy">~30% of cases</strong>. In vitro transfection studies classified these
             variants as either <strong className="text-navy">gain-of-function (GOF)</strong>, increasing retinoic
@@ -235,34 +250,39 @@ export default function Research({ lang }: { lang: Lang }) {
               Caron et al. 2023
             </a>
             ).
+            </>}
           </p>
           <p>
-            <strong className="text-navy">Movement disorders</strong> such as dystonia are generally thought to
+            {de ? <>Bewegungsstörungen wie die Dystonie werden u.a. durch eine Fehlfunktion im Striatum verursacht - ein Teilbereich des Basalgangliensystems, der für die Steuerung von Bewegungen, für Entscheidungen und für das Belohnungssystem zuständig ist. Das Striatum besteht zu über 90 % aus sogenannten mittelgroßen dornentragenden Projektionsneuronen (engl. medium spiny neurons - MSNs), welche zwei primäre Phänotypen aufweisen: D1-Typ Dopaminrezeptorträger (D1R) und D2-Typ Dopaminrezeptorträger (D2R).</> : <>
+<strong className="text-navy">Movement disorders</strong> such as dystonia are generally thought to
             arise from <strong className="text-navy">dysfunction within the striatum</strong>, a key component of
             the basal ganglia involved in motor control, decision-making, and reward processing. The striatum is
             composed predominantly of <strong className="text-navy">medium spiny neurons (MSNs)</strong>, which
             account for more than 90% of its neuronal population and are divided into two main subtypes based on
             dopamine receptor expression: <strong className="text-navy">D1 receptor–expressing (D1R)</strong> and{" "}
             <strong className="text-navy">D2 receptor–expressing (D2R)</strong> neurons.
+            </>}
           </p>
           <p>
-            RARB is highly expressed in the striatum, where it plays a critical role both in the development of D1R
+            {de ? <>RARB wird im Striatum stark exprimiert und erfüllt dort zwei wichtige Aufgaben: zum einen steuert es die Neurogenese der mittelgroßen dornentragenden Projektionsneuronen vom Typ D1R, zum anderen übt es eine neuroprotektive Funktion für jene des Typs D2R aus (<a href="https://www.sciencedirect.com/science/article/pii/S0301008222000326?via%3Dihub" target="_blank" rel="noreferrer" className="text-teal underline">Ciancia et al. 2022</a>).</> : <>
+RARB is highly expressed in the striatum, where it plays a critical role both in the development of D1R
             MSNs during embryogenesis and in neuroprotection of D2R MSNs in adulthood (
             <a href="https://www.sciencedirect.com/science/article/pii/S0301008222000326?via%3Dihub" target="_blank" rel="noreferrer" className="text-teal underline">
               Ciancia et al. 2022
             </a>
             ).
+            </>}
           </p>
 
           <div className="pt-4">
-            <p className="text-foreground/85">
+            <p className="text-foreground/85">{de ? <>Die Herstellung und umfassende Charakterisierung von vier patientenspezifischen <em>Rarb</em>-Mausmodellen (<em>Rarb</em><sup>-/-</sup>, <em>Rarb</em><sup>R387C/+</sup>, <em>Rarb</em><sup>L402P/+</sup> und <em>Rarb</em><sup>+/-</sup>) lieferte folgende wichtige Erkenntnisse (<a href="https://www.biorxiv.org/content/10.64898/2026.02.20.706764v1" target="_blank" rel="noreferrer" className="text-teal underline">Zinter et al. 2026</a>):</> : <>
               Generation and comprehensive analysis of four patient-specific <em>Rarb</em> mouse models yielded
               several key findings (
               <a href="https://www.biorxiv.org/content/10.64898/2026.02.20.706764v1" target="_blank" rel="noreferrer" className="text-teal underline">
                 Zinter et al. 2026
               </a>
               ):
-            </p>
+            </>}</p>
             <div className="flex flex-wrap gap-2 mt-4">
               {[
                 <><em>Rarb</em><sup>-/-</sup></>,
@@ -278,7 +298,7 @@ export default function Research({ lang }: { lang: Lang }) {
           </div>
 
           <div className="grid md:grid-cols-2 gap-5 pt-4">
-            {findings.map((f, i) => (
+            {(de ? findingsDe : findings).map((f, i) => (
               <div key={i} className="rounded-2xl border border-border bg-card p-6 hover:border-teal/40 hover:shadow-md transition-all">
                 <div className="flex items-center gap-3 mb-3">
                   <div className="w-9 h-9 rounded-lg bg-teal/10 text-teal font-display font-bold flex items-center justify-center">
@@ -294,15 +314,15 @@ export default function Research({ lang }: { lang: Lang }) {
 
         {/* Section 3 — Three research pillars */}
         <article className="space-y-8">
-          <SectionTitle eyebrow={de ? "Strategie" : "Strategy"} title="Three research pillars for MCOPS12" />
-          <p className="text-lg leading-relaxed text-foreground/85">
+          <SectionTitle eyebrow={de ? "Strategie" : "Strategy"} title={de ? "Drei Forschungsschwerpunkte für MCOPS12" : "Three research pillars for MCOPS12"} />
+          <p className="text-lg leading-relaxed text-foreground/85">{de ? <>In enger Zusammenarbeit mit unseren Wissenschaftler:innen und unseren Partner-Organisationen – A Cure for Sophia and Friends und A Cure for Sienna – haben wir drei zentrale Forschungsschwerpunkte etabliert. Diese zielen darauf ab, einerseits das Verständnis der Krankheitsmechanismen zu vertiefen sowie Messinstrumente (Outcome Measures) und Biomarker für zukünftige klinische Studien zu etablieren.</> : <>
             In close collaboration with our <strong className="text-navy">scientific advisors</strong> and sister
             nonprofit organizations — <strong className="text-navy">A Cure for Sophia and Friends</strong> and{" "}
             <strong className="text-navy">A Cure for Sienna</strong> — we have established{" "}
             <strong className="text-navy">three key research pillars</strong> aimed at advancing our understanding
             of disease mechanisms and defining <strong className="text-navy">outcome measures and biomarkers</strong>{" "}
             for future clinical trials.
-          </p>
+          </>}</p>
 
           <div className="grid lg:grid-cols-3 gap-6">
             {pillars.map((p) => {

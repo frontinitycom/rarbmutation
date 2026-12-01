@@ -2,7 +2,7 @@ import { Link, useParams } from "react-router-dom";
 import { ArrowLeft, Heart, Sparkles } from "lucide-react";
 import { PageHero } from "@/pages/WhoWeAre";
 import { Placeholder } from "@/components/site/Bits";
-import { kidsProfiles } from "@/content/kidsProfiles";
+import { kidsProfiles, simonGermanStory } from "@/content/kidsProfiles";
 import type { Lang } from "@/content/site";
 import { geneFmt } from "@/lib/gene";
 import simonPhoto from "@/assets/simon-schulbeginn.jpg";
@@ -39,8 +39,9 @@ const photoBySlug: Record<string, string> = {
 
 export default function KidProfile({ lang }: { lang: Lang }) {
   const { slug } = useParams<{ slug: string }>();
-  const profile = kidsProfiles.find((k) => k.slug === slug);
   const de = lang === "de";
+  const original = kidsProfiles.find((k) => k.slug === slug);
+  const profile = original && de && slug === "simon" ? { ...original, ...simonGermanStory } : original;
   const backHref = `${de ? "/de" : ""}/meet-our-kids`;
 
   if (!profile) {

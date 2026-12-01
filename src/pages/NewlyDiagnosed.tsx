@@ -21,7 +21,7 @@ export default function NewlyDiagnosed({ lang }: { lang: Lang }) {
                 <span className="text-xs uppercase tracking-[0.2em] font-semibold text-teal">{de ? "Familien" : "Families"}</span>
               </div>
               <h1 className="font-display text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold leading-[1.05] text-balance text-navy">
-                {de ? "Frisch " : "Newly "}
+                {de ? "Neu " : "Newly "}
                 <span className="relative inline-block">
                   <span className="relative z-10 bg-gradient-to-r from-amber to-amber/70 bg-clip-text text-transparent">
                     {de ? "diagnostiziert" : "Diagnosed"}
@@ -31,7 +31,7 @@ export default function NewlyDiagnosed({ lang }: { lang: Lang }) {
               </h1>
               <p className="text-lg sm:text-xl text-foreground/75 max-w-xl leading-relaxed">
                 {de
-                  ? "Willkommen in der MCOPS12-Community — ihr seid nicht allein. Hier sind die ersten Schritte, die anderen Familien geholfen haben."
+                  ? "Willkommen in der MCOPS12-Community"
                   : "Welcome to the MCOPS12 community — you are not alone. Here are the first steps that have helped other families."}
               </p>
               <div className="flex flex-wrap gap-3 pt-2">
@@ -64,7 +64,7 @@ export default function NewlyDiagnosed({ lang }: { lang: Lang }) {
                   </div>
                   <div>
                     <div className="font-display text-2xl font-bold text-teal">∞</div>
-                    <div className="text-[11px] uppercase tracking-wider text-foreground/60 mt-1">{de ? "Support" : "Support"}</div>
+                    <div className="text-[11px] uppercase tracking-wider text-foreground/60 mt-1">{de ? "Unterstützung" : "Support"}</div>
                   </div>
                 </div>
               </div>
@@ -88,22 +88,22 @@ export default function NewlyDiagnosed({ lang }: { lang: Lang }) {
             </div>
             <div className="md:col-span-9 space-y-5 text-foreground/85 leading-relaxed text-lg">
               <p className="font-display text-xl text-navy font-semibold">
-                {de ? "Liebe frisch diagnostizierte Familie," : "Dear newly diagnosed family,"}
+                {de ? "Liebe Familie," : "Dear newly diagnosed family,"}
               </p>
               <p>
                 {de
-                  ? <>Willkommen in der MCOPS12-Community. Auch wenn diese Diagnose vielleicht nicht das war, was ihr erwartet habt, werdet ihr Teil eines Netzwerks von Familien, die ähnliche Erfahrungen und Wissen teilen. Viele von uns erinnern sich noch genau an den Moment, als wir die MCOPS12-Diagnose (<em>RARB</em>-Genmutation) erhalten haben, und an die Fragen und Unsicherheiten, die damit einhergingen.</>
+                  ? <>herzlich willkommen in der MCOPS12-Gemeinschaft. Die Diagnose MCOPS12 zu erhalten, verändert von einer Sekunde auf die andere das ganze Leben. Viele von uns erinnern sich noch genau an diesen Moment und all die Fragen und Unsicherheiten, die damit einhergingen.</>
                   : <>Welcome to the MCOPS12 community. While this diagnosis may not be something you anticipated, you are joining a network of families who share similar experiences and knowledge. Many of us remember the moment of receiving a MCOPS12 (<em>RARB</em> gene mutation) diagnosis and the questions and uncertainties that came with it.</>}
               </p>
               <p>
                 {de
-                  ? "Auch wenn das Leben jetzt eine andere Richtung nimmt als ursprünglich geplant, finden viele Familien entlang des Weges wertvolle Verbindungen und Unterstützung."
+                  ? "Um andere Familien in dieser Zeit zu unterstützen, haben wir begonnen ein starkes globales Netzwerk aufzubauen. Cure MCOPS12 ist mit den beiden Partnerorganisationen zu einer großen Community gewachsen, die bereits viel bewegt hat. Der persönliche Austausch zwischen betroffenen Familien ist immer wieder aufs Neue bewegend und gewinnbringend."
                   : "Although life may now take a different direction than originally planned, many families find meaningful connections and valuable support along the way."}
               </p>
               <div className="border-l-4 border-amber bg-amber/5 rounded-r-2xl px-6 py-4">
                 <p className="font-display text-lg md:text-xl font-bold text-navy">
                   {de
-                    ? "Wie geht es weiter? Im Folgenden findet ihr Informationen und Schritte, die vielen MCOPS12-Familien früh geholfen haben."
+                    ? "Wie geht es weiter? Im Folgenden findet ihr Informationen und Schritte, die viele MCOPS12-Familien gerade in der ersten Zeit als hilfreich empfunden haben."
                     : "What comes next? Below you will find information and steps that many MCOPS12 families have found helpful early on."}
                 </p>
               </div>
@@ -116,12 +116,12 @@ export default function NewlyDiagnosed({ lang }: { lang: Lang }) {
 
 
       <section className="container-wide pb-12">
-        <SectionTitle eyebrow="01" title={de ? "Vernetzt euch mit der Community" : "Connect with the community"} />
+        <SectionTitle eyebrow="01" title={de ? "Vernetzt euch mit der Gemeinschaft" : "Connect with the community"} />
         <Reveal>
           <div className="bg-card border border-border rounded-3xl p-8 space-y-6">
             <p className="text-foreground/85 leading-relaxed">
               {de
-                ? "Wir haben eine private Facebook-Gruppe (MCOPS12 Patient Families – Support Group). Klickt hier, tretet der Community bei und vernetzt euch mit anderen Familien."
+                ? "Wir haben eine private Facebook-Gruppe (MCOPS12 Patient Families - Support Group). Mit einem Klick könnt ihr der Gemeinschaft beitreten und euch mit anderen Familien austauschen."
                 : "We have a private facebook page (MCOPS12 Patient Families – Support Group). Click here, join the community and connect with other families."}
             </p>
             <a
@@ -136,7 +136,7 @@ export default function NewlyDiagnosed({ lang }: { lang: Lang }) {
             <div className="pt-4 border-t border-border space-y-4">
               <p className="text-foreground/85">
                 {de
-                  ? "Zusätzlich könnt ihr euch auch direkt an uns oder an unsere Partnerorganisationen A Cure for Sophia and Friends in den USA und A Cure for Sienna in Australien wenden."
+                  ? "Darüber hinaus könnt ihr euch jederzeit direkt an uns oder an unsere Partnerorganisationen „A Cure for Sophia and Friends“ in den USA und „A Cure for Sienna“ in Australien wenden."
                   : "In addition, you can also directly reach out either to us or to our partner organizations A Cure for Sophia and Friends in the United States and A Cure for Sienna in Australia."}
               </p>
               <div className="grid sm:grid-cols-3 gap-4">
@@ -166,7 +166,7 @@ export default function NewlyDiagnosed({ lang }: { lang: Lang }) {
       </section>
 
       <section className="container-wide pb-12">
-        <SectionTitle eyebrow="02" title={de ? "An der Forschung teilnehmen" : "Participate in research"} />
+        <SectionTitle eyebrow="02" title={de ? "Nimm an der Forschung teil" : "Participate in research"} />
         <Reveal>
           <div className="bg-gradient-to-br from-navy to-navy-deep text-white rounded-3xl p-8 md:p-10 space-y-5 overflow-hidden break-words">
             <div className="flex items-center gap-4">
@@ -177,22 +177,22 @@ export default function NewlyDiagnosed({ lang }: { lang: Lang }) {
             </div>
             <p className="text-white/90 leading-relaxed">
               {de
-                ? "Cure MCOPS12, A Cure for Sophia and Friends und A Cure for Sienna haben sich mit dem CHU Sainte-Justine (Montréal, Kanada) zusammengeschlossen, um ein Patientenregister aufzubauen und eine Natural History Study durchzuführen. Die Studie läuft seit 2024."
+                ? "Cure MCOPS12, A Cure for Sophia and Friends und A Cure for Sienna haben sich mit dem CHU Sainte-Justine (Montréal, Kanada) zusammengeschlossen, um ein Patient:innenregister aufzubauen und eine Natural History Study durchzuführen. Die Studie läuft bereits seit 2024."
                 : "Cure MCOPS12, A Cure for Sophia and Friends, and A Cure for Sienna have partnered with CHU Sainte-Justine (Montréal, Canada) to establish a patient registry and conduct a natural history study. The study has been underway since 2024."}
             </p>
             <p className="text-white/85 leading-relaxed">
               {de
-                ? "Daten werden über verschiedene Wege erhoben — Fragebögen, klinische Untersuchungen und das Hochladen medizinischer Befunde. 2026 wurde die Studie um Biomarker-Forschung erweitert, darunter EEG sowie metabolomische und proteomische Analysen von Blutplasmaproben der Patient:innen."
+                ? "Die Daten werden über verschiedene Ansätze erhoben, darunter Fragebögen, klinische Untersuchungen und das Hochladen medizinischer Befunde. Im Jahr 2026 wurde die Studie um eine Biomarker-Forschung erweitert, die sowohl EEG als auch metabolomische und proteomische Analysen von Blutplasmaproben der Patient:innen umfasst."
                 : "Data are collected through multiple approaches, including questionnaires, clinical assessments, and the upload of medical records. In 2026, the study was expanded to include biomarker research, comprising EEG as well as metabolomic and proteomic analyses of patient blood plasma samples."}
             </p>
             <p className="text-white/90 leading-relaxed font-semibold">
               {de
-                ? "Eure Teilnahme ist entscheidend, um zu verstehen, wie sich die Erkrankung über die Zeit verändert."
+                ? "Eure Teilnahme ist wichtig, um das Verständnis der Krankheitsphänotypen und deren Veränderung im Laufe der Zeit zu verbessern."
                 : "Your participation is crucial to improving our understanding of disease phenotypes and how they change over time."}{" "}
               <span className="font-normal text-white/85">
-                {de ? "More infos: " : "To learn more, click "}
-                <a href="/join-natural-history-study" className="underline hover:text-amber">
-                  {de ? "Zur Natural History Study" : "Join The Natural History Study"}
+                {de ? "Mehr Infos: " : "To learn more, click "}
+                <a href={de ? "/de/join-natural-history-study" : "/join-natural-history-study"} className="underline hover:text-amber">
+                  {de ? "Teilnahme an der Natural History Study" : "Join The Natural History Study"}
                 </a>.
               </span>
             </p>
@@ -212,7 +212,7 @@ export default function NewlyDiagnosed({ lang }: { lang: Lang }) {
       </section>
 
       <section className="container-wide pb-20">
-        <SectionTitle eyebrow="03" title={de ? "Awareness schaffen" : "Raise awareness"} />
+        <SectionTitle eyebrow="03" title={de ? "Generiere Aufmerksamkeit" : "Raise awareness"} />
         <Reveal>
           <div className="space-y-6">
             <div className="bg-card border border-border rounded-3xl p-8 space-y-5">
@@ -220,11 +220,11 @@ export default function NewlyDiagnosed({ lang }: { lang: Lang }) {
                 <div className="w-14 h-14 rounded-2xl bg-teal/10 text-teal flex items-center justify-center">
                   <Heart className="w-7 h-7" />
                 </div>
-                <h3 className="font-display text-2xl font-bold text-navy">{de ? "Awareness und Fundraising" : "Awareness and fundraising"}</h3>
+                <h3 className="font-display text-2xl font-bold text-navy">{de ? "Aufmerksamkeit und Spenden" : "Awareness and fundraising"}</h3>
               </div>
               <p className="text-foreground/85 leading-relaxed">
                 {de
-                  ? "Den größten Hebel haben unsere Familien beim Sichtbar-Machen der Erkrankung und beim Sammeln von Spenden. Da MCOPS12 ultra-selten ist, liegt es an uns, sie bekannt zu machen — und Forschung braucht Mittel, um voranzukommen."
+                  ? "Wir als betroffene Familien können am meisten bewirken, indem wir aufklären und Spenden sammeln. Da MCOPS12 extrem selten ist, liegt es an uns, die Erkrankung bekannt zu machen. Gleichzeitig ist die Forschung auf finanzielle Unterstützung angewiesen, um Meilensteine zu erreichen."
                   : "The largest impacts our families can make are by spreading awareness and by fundraising. Since MCOPS12 is ultra-rare, it is up to us to make it known — and research needs funding to keep moving forward."}
               </p>
             </div>
@@ -236,11 +236,11 @@ export default function NewlyDiagnosed({ lang }: { lang: Lang }) {
                   <HandHeart className="w-7 h-7" />
                 </div>
                 <h4 className="font-display text-xl font-bold text-navy">
-                  {de ? "Teile unsere Geschichte" : "Share our story"}
+                  {de ? "Teilt unsere Geschichte" : "Share our story"}
                 </h4>
                 <p className="text-foreground/80 text-sm leading-relaxed">
                   {de
-                    ? "Folgt uns auf LinkedIn und Facebook und teilt unsere Beiträge. Jeder neue Kontakt kann der nächste Unterstützer sein."
+                    ? "Vernetzt euch mit uns auf LinkedIn und Facebook und teilt unsere Beiträge. Jeder Klick kann Türen zu neuen Unterstützenden öffnen."
                     : "Follow us on LinkedIn and Facebook and share our posts with your network. Every new contact could be the next supporter."}
                 </p>
                 <div className="flex gap-3 pt-2">
@@ -271,11 +271,11 @@ export default function NewlyDiagnosed({ lang }: { lang: Lang }) {
                   <Heart className="w-7 h-7" />
                 </div>
                 <h4 className="font-display text-xl font-bold text-navy">
-                  {de ? "Unterstütze unsere Kampagne" : "Back our campaign"}
+                  {de ? "Unterstützt unsere Kampagne" : "Back our campaign"}
                 </h4>
                 <p className="text-foreground/80 text-sm leading-relaxed">
                   {de
-                    ? "Jede Spende bringt uns der Heilung näher. Hilf mit, die Forschung zu MCOPS12 voranzubringen."
+                    ? "Jeder Beitrag bringt uns dem Ziel einer Therapie näher."
                     : "Every donation brings us closer to a cure. Help fund the research that drives MCOPS12 forward."}
                 </p>
                 <div className="pt-2">

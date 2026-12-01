@@ -2,6 +2,7 @@ import { Link, NavLink, useLocation } from "react-router-dom";
 import { useEffect, useState } from "react";
 import { ChevronDown, ChevronRight, Globe, Menu, X } from "lucide-react";
 import { t, type Lang } from "@/content/site";
+import { languagePath } from "@/lib/language";
 import { cn } from "@/lib/utils";
 import logo from "@/assets/logo.png";
 
@@ -25,10 +26,7 @@ export default function Navbar({ lang }: { lang: Lang }) {
   useEffect(() => setOpen(false), [pathname]);
 
   const otherLang: Lang = lang === "en" ? "de" : "en";
-  const otherPath = (() => {
-    if (lang === "en") return "/de" + (pathname === "/" ? "" : pathname);
-    return pathname.replace(/^\/de/, "") || "/";
-  })();
+  const otherPath = languagePath(pathname, otherLang);
 
   const isActive = (path: string) => {
     const current = pathname.replace(/^\/de/, "") || "/";

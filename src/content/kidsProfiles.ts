@@ -249,3 +249,15 @@ export const kidsProfiles: KidProfile[] = [
 ];
 
 export const kidPhotoMap: Record<string, string> = {};
+
+export const simonGermanStory = {
+ messageTitle: "Eine Nachricht von Simons Eltern:",
+ messageParagraphs: [
+  'Wie ist es ein Kind mit Beeinträchtigung großzuziehen? Emily Perl Kingsley verfasste dazu einen bewegenden Text, der auch einige unserer Gefühle widerspiegelt. „Willkommen in Holland“ von Emily Perl Kingsley (autismus-kultur.de) Uns wurde regelrecht der Boden unter den Füßen weggezogen, als wir von Simons seltenem Gendefekt erfuhren.',
+  'Simon war von Beginn an ein kleiner Kämpfer. Gleich nach der Geburt musste er aufgrund von Atemproblemen mehrere Wochen auf der Intensivstation verbringen. In dieser Zeit wurde uns auch mitgeteilt, dass Simon Mikrophthalmie hat und ein Leben lang blind sein wird. Die Reihe der schlechten Nachrichten setzte sich fort und im Jänner 2018 erfuhren wir über Simons Mutation im RARB Gen, eine Krankheit die auch MCOPS 12 genannt wird. Zu diesem Zeitpunkt gab es weltweit gerade einmal zwanzig Personen mit der gleichen Diagnose. Wir erhielten kaum Informationen oder fachliche Unterstützung. Die Ratlosigkeit und ungewisse Zukunftsperspektive brachten uns an den Rand unserer Kräfte.',
+  'In diesen dunklen Stunden unseres Lebens konnten wir auf unsere Familien und guten Freunde zählen, die uns zur Seite standen - und auf Simon, der uns mit seinem frohen Wesen immer wieder aufs Neue motivierte und inspirierte.',
+  'Obwohl Simon de facto blind ist und nicht sitzen, gehen oder sprechen kann, hat uns die bisherige Reise mit ihm in so vielen Dingen verändert. In puncto gute Laune ist er unser großes Vorbild und seine Lebensfreude ist einfach unglaublich ansteckend. Wenn er mit seinem Discolicht spielt, Musik hört oder im Wasser schwimmt scheint es, als wäre er das glücklichste Kind auf Erden.',
+ ],
+ dreamsTitle: "Unsere Träume für Simon:",
+ dreamsParagraphs: ['Wir wünschen unserem kleinen Sonnenschein ein glückliches und selbstbestimmtes Leben.', 'Dafür möchten wir das Unmögliche möglich machen und eine Therapie für Simon und alle anderen MCOPS 12 Patient:innen finden.'],
+};

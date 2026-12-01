@@ -22,7 +22,7 @@ export default function NaturalHistoryStudy({ lang }: { lang: Lang }) {
           <Reveal>
             <LeadParagraph>
               {de
-                ? "In Zusammenarbeit mit A Cure for Sophia and Friends, A Cure for Sienna und Cure MCOP12 hat das CHU Sainte-Justine im Jahr 2024 eine MCOPS12 (RARB) Natural History Study gestartet."
+                ? "In Zusammenarbeit mit den Organisationen A Cure for Sophia and Friends, A Cure for Sienna und Cure MCOPS12 hat das CHU Sainte-Justine im Jahr 2024 zu MCOPS12 (RARB) eine Natural History Study ins Leben gerufen."
                 : "In collaboration with A Cure for Sophia and Friends, A Cure for Sienna and Cure MCOP12, CHU Sainte-Justine has launched a MCOPS12 (RARB) Natural History Study in 2024."}
             </LeadParagraph>
           </Reveal>
@@ -31,7 +31,7 @@ export default function NaturalHistoryStudy({ lang }: { lang: Lang }) {
             <Reveal delay={80}>
               <p>
                 {de
-                  ? "Die MCOPS12 Natural History Study erhebt Basisdaten sowie Beurteilungen der neurologischen Entwicklung und der motorischen Fähigkeiten. Teilnahmeberechtigt sind Personen jeden Alters aus allen Ländern, die pathogene oder wahrscheinlich pathogene Varianten im RARB-Gen tragen."
+                  ? "Im Rahmen der MCOPS12 Natural History Study werden sowohl Basisdaten der Betroffenen als auch detaillierte Parameter zur neurologischen Entwicklung und Motorik systematisch erfasst. Teilnahmeberechtigt sind Personen jeglichen Alters und Herkunft mit pathogenen oder wahrscheinlich pathogenen Varianten im RARB-Gen."
                   : "The MCOPS12 Natural History Study collects baseline data, assessments of neurodevelopment and motor skills. Individuals of any age, from any country, carrying pathogenic or likely pathogenic variants in the RARB gene are eligible to participate."}
               </p>
             </Reveal>
@@ -39,7 +39,7 @@ export default function NaturalHistoryStudy({ lang }: { lang: Lang }) {
             <Reveal delay={160}>
               <p>
                 {de
-                  ? "Die Studie umfasst jährliche Fragebögen für Teilnehmer:innen und Ärzt:innen sowie das Hochladen von Hirn-MRTs und Videos der Teilnehmer:innen. Im Jahr 2026 wurde die Studie um Biomarker-Forschung erweitert, einschließlich EEG sowie metabolomischer und proteomischer Analysen von Blutplasmaproben der Patient:innen."
+                  ? "Die Studie umfasst jährliche Fragebögen für Teilnehmende und Ärzt:innen sowie das Hochladen von MRT-Aufnahmen des Gehirns und Patient:innenvideos. Im Jahr 2026 wurde die Studie um Biomarker-Studien erweitert, die sowohl EEGs als auch metabolomische und proteomische Analysen von Blutplasmaproben der Betroffenen beinhalten."
                   : "The study entails annual participant and physician questionnaires, as well as uploading brain MRIs and participant videos. In 2026, the study was expanded to include biomarker research, comprising EEG as well as metabolomic and proteomic analyses of patient blood plasma samples."}
               </p>
             </Reveal>
@@ -50,10 +50,10 @@ export default function NaturalHistoryStudy({ lang }: { lang: Lang }) {
       <section className="container-tight pb-12">
         <Reveal>
           <div className="bg-gradient-to-br from-navy to-navy-deep text-white rounded-3xl p-10 shadow-[var(--shadow-card)]">
-            <SectionTitle eyebrow={de ? "INTERESSIERT?" : "FAMILIES"} title={de ? "Behandeln Sie eine:n Patient:in mit MCOPS12?" : "Interested?"} light />
+            <SectionTitle eyebrow={de ? "FACHKREISE" : "FAMILIES"} title={de ? "Sie behandeln eine Person mit MCOPS12?" : "Interested?"} light />
             <p className="text-white/90 leading-relaxed -mt-2">
               {de
-                ? "Bitte kontaktieren Sie Valerie Chu, genetische Beraterin und Studienkoordinatorin, CHU Sainte-Justine."
+                ? "Bitte kontaktieren Sie Valerie Chu (Genetische Beratung und Studienkoordination, CHU Sainte-Justine)."
                 : "Please contact Valerie Chu, genetic counsellor and study coordinator, CHU Sainte-Justine."}
             </p>
             <a
@@ -85,7 +85,7 @@ export default function NaturalHistoryStudy({ lang }: { lang: Lang }) {
               </div>
               <div>
                 <h4 className="font-display text-lg font-bold text-navy">
-                  {de ? "Studien-Flyer" : "Study flyer"}
+                  Study flyer
                 </h4>
                 <p className="text-sm text-foreground/75 mt-1">
                   Flyer – RARB (MCOPS12) Natural History Study.pdf
@@ -106,9 +106,7 @@ export default function NaturalHistoryStudy({ lang }: { lang: Lang }) {
               </div>
               <div>
                 <h4 className="font-display text-lg font-bold text-navy">
-                  {de
-                    ? "Präsentation – MCOPS12 Familien-Webinar 2024"
-                    : "Presentation – 2024 MCOPS12 families webinar"}
+                  Presentation – 2024 MCOPS12 families webinar
                 </h4>
                 <p className="text-sm text-foreground/75 mt-1">
                   RARB Natural History Study_V. Chu_2024.pdf
