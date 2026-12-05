@@ -172,7 +172,7 @@ export default function Research({ lang }: { lang: Lang }) {
             </h1>
             <p className="text-lg sm:text-xl text-foreground/75 max-w-2xl leading-relaxed">
               {de
-                ? "Von RARB-Biologie über patientenspezifische Mausmodelle bis hin zu iPSC-Neuronen — unsere drei Forschungssäulen treiben MCOPS12 voran."
+                ? "Von der RARB-Biologie zu patientenspezifische Mausmodelle und iPSC-Neuronen: der aktuelle Stand der Forschung zu MCOPS12 im Überblick"
                 : "From RARB biology to patient-specific mouse models and iPSC-derived neurons — our three research pillars are advancing MCOPS12 science."}
             </p>
             <div className="flex flex-wrap gap-2 pt-2">

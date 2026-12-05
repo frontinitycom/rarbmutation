@@ -8,7 +8,8 @@ import { Collapsible, CollapsibleContent, CollapsibleTrigger } from "@/component
 import bankQr from "@/assets/bank-qr.png";
 import taxLogo from "@/assets/tax-deductible-logo.png";
 
-const DONORBOX_URL = "https://donorbox.org/cure-mcops12";
+// Form-only view: no campaign text and no share box around the donation form.
+const DONORBOX_URL = "https://donorbox.org/embed/cure-mcops12";
 
 export default function Donate({ lang }: { lang: Lang }) {
   const de = lang === "de";
